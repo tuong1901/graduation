@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thiệp Mời Lễ Tốt Nghiệp 2026 — Trường Đại học CMC</title>
+  <meta
+    name="description"
+    content="Thân mời bạn đến tham dự Lễ Tốt Nghiệp 2026 — Trường Đại học CMC vào Chủ Nhật, ngày 13/12/2026 tại Trung tâm Hội nghị Quốc gia, Hà Nội."
+  />
+  <meta property="og:title" content="Thiệp Mời Lễ Tốt Nghiệp 2026 — Trường Đại học CMC" />
+  <meta
+    property="og:description"
+    content="Chủ Nhật, 13/12/2026 (12:00 – 17:00) · Trung tâm Hội nghị Quốc gia. Kiểm tra tọa độ & lộ trình từ vị trí của bạn."
+  />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Vietnamese-ready Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Leaflet Map CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    crossorigin=""
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="gate-locked">
+  <!-- Subtle Confetti Canvas -->
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <!-- Pre-Invitation Coordinate Gate -->
+  <div id="invitationGate" class="invitation-gate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+    <div class="gate-card">
+      <div class="gate-meta">
+        <span class="mono-tag">TRƯỜNG ĐẠI HỌC CMC · NIÊN KHÓA 2026</span>
+      </div>
+
+      <div class="gate-emblem" aria-hidden="true">
+        <svg width="46" height="46" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="24" cy="24" r="22" stroke="#8C6D46" stroke-width="0.9" stroke-dasharray="2.5 3" />
+          <path d="M24 14L36 19.5L24 25L12 19.5L24 14Z" stroke="#13294B" stroke-width="1.3" stroke-linejoin="round" />
+          <path d="M17 22.5V27.8C17 29.5 20.1 31 24 31C27.9 31 31 29.5 31 27.8V22.5" stroke="#13294B" stroke-width="1.2" stroke-linecap="round" />
+          <path d="M34 20.5V27.5" stroke="#8C6D46" stroke-width="1.3" stroke-linecap="round" />
+          <circle cx="34" cy="29" r="1.4" fill="#8C6D46" />
+        </svg>
+      </div>
+
+      <h1 id="gateTitle" class="gate-title">Thiệp Mời <em>Lễ Tốt Nghiệp</em></h1>
+      <p class="gate-subtitle">Chủ Nhật, 13/12/2026 · Trung tâm Hội nghị Quốc gia, Hà Nội</p>
+      <p class="gate-byline">Từ: <strong id="gateHostName">Tân Cử Nhân CMC</strong></p>
+
+      <div class="gate-rule"></div>
+
+      <p class="gate-desc" id="gateDesc">
+        Mỗi lời mời được cá nhân hóa riêng. Vui lòng xác nhận vị trí hiện tại của bạn để mở thiệp mời và xem lộ trình di chuyển tới buổi lễ.
+      </p>
+
+      <div class="gate-actions">
+        <button type="button" class="btn-primary btn-full" id="gateOpenBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2v3M12 19v3M2 12h3M19 12h3" />
+            <circle cx="12" cy="12" r="5" />
+          </svg>
+          <span id="gateOpenBtnText">Xác nhận vị trí &amp; Mở thiệp mời</span>
+        </button>
+
+        <p class="gate-status" id="gateStatusText" aria-live="polite"></p>
+
+        <button type="button" class="btn-text-sm gate-skip" id="gateSkipBtn">
+          Mở thiệp mời chung (không bật vị trí)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Editorial Masthead -->
+  <header class="masthead">
+    <div class="masthead-inner container">
+      <div class="masthead-left">
+        <span class="mono-tag" id="mastheadIssue">LỄ TỐT NGHIỆP · 13/12/2026</span>
+      </div>
+
+      <a href="#top" class="masthead-brand" aria-label="Về đầu trang">
+        <span class="brand-university">ĐẠI HỌC CMC</span>
+      </a>
+
+      <nav class="masthead-nav" aria-label="Điều hướng chính">
+        <a href="#loi-ngo">Lời mời</a>
+        <a href="#lich-trinh">Lịch trình</a>
+        <a href="#toa-do">Tọa độ &amp; Đường đi</a>
+        <a href="#xac-nhan">Xác nhận</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Editorial Cover Spread -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <!-- Left Column: Cover Story & Coordinate Greeting -->
+        <div class="hero-copy">
+          <div class="hero-kicker">
+            <span class="mono-tag" id="venueCoordTag">21.0065° N, 105.7870° E — HÀ NỘI</span>
+            <span class="kicker-dot">·</span>
+            <span class="mono-tag">PHÒNG KHÁNH TIẾT · TTHNQG</span>
+          </div>
+
+          <p class="hero-eyebrow" id="heroEyebrow">Thư mời trân trọng</p>
+
+          <h1 class="hero-title">
+            Lễ <em>Tốt Nghiệp</em>
+            <span class="hero-title-sub">Niên khóa 2026 · Trường Đại học CMC</span>
+          </h1>
+
+          <div class="graduate-byline">
+            <div class="byline-item">
+              <span class="byline-label">Tân Cử Nhân</span>
+              <strong class="byline-value" id="heroGraduateName">Tân Cử Nhân CMC</strong>
+            </div>
+            <div class="byline-divider"></div>
+            <div class="byline-item">
+              <span class="byline-label">Khoa / Chương trình</span>
+              <span class="byline-value" id="heroGraduateMajor">Khoa Công nghệ Thông tin &amp; Truyền thông — Khóa 2026</span>
+            </div>
+          </div>
+
+          <div class="hero-meta-grid">
+            <div class="meta-cell">
+              <span class="meta-label">Thời gian</span>
+              <span class="meta-val" id="heroDateDisplay">Chủ Nhật, ngày 13/12/2026</span>
+              <span class="meta-sub" id="heroTimeRange">Đón khách &amp; chụp ảnh: 12:00 – 13:30 · Lễ chính: 14:00 – 17:00</span>
+            </div>
+            <div class="meta-cell">
+              <span class="meta-label">Địa điểm</span>
+              <span class="meta-val" id="heroVenueName">Trung tâm Hội nghị Quốc gia</span>
+              <span class="meta-sub" id="heroVenueAddress">Số 57 Đại lộ Thăng Long, Mễ Trì, Nam Từ Liêm, Hà Nội</span>
+            </div>
+          </div>
+
+          <!-- Coordinate-Based Personalized Greeting Card -->
+          <div class="coord-greeting-card" id="coordGreetingCard">
+            <div class="coord-greeting-header">
+              <span class="coord-pill">
+                <span class="pulse-dot" id="heroCoordDot"></span>
+                <span id="heroCoordBadge">CÁ NHÂN HÓA THEO TỌA ĐỘ</span>
+              </span>
+              <span class="mono-small" id="heroCoordNumbers">Chờ định vị vị trí của bạn</span>
+            </div>
+
+            <p class="coord-greeting-text" id="heroGreetingMessage">
+              Bạn đang ở đâu lúc này? Kiểm tra tọa độ hiện tại để tấm thiệp tự động tính khoảng cách, thời gian di chuyển và vẽ lộ trình tương đương từ vị trí của bạn tới buổi lễ.
+            </p>
+
+            <div class="coord-greeting-actions">
+              <button type="button" class="btn-primary" id="heroLocateBtn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 2v3M12 19v3M2 12h3M19 12h3" />
+                  <circle cx="12" cy="12" r="5" />
+                </svg>
+                <span id="heroLocateBtnText">Kiểm tra tọa độ &amp; Tìm đường từ chỗ bạn</span>
+              </button>
+              <a href="#xac-nhan" class="btn-secondary">Xác nhận tham dự</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Editorial Arch Portrait & Date Stamp -->
+        <div class="hero-visual">
+          <div class="editorial-frame">
+            <div class="frame-top-bar">
+              <span class="mono-small">NIÊN KHÓA 2022 – 2026</span>
+              <span class="mono-small">13/12/2026</span>
+            </div>
+
+            <div class="arch-canvas" id="portraitFrame">
+              <!-- Default Minimalist Architectural & Graduation Cap Artwork -->
+              <div class="arch-illustration" id="defaultArtwork">
+                <svg viewBox="0 0 320 400" fill="none" xmlns="http://www.w3.org/2000/svg" class="arch-svg" aria-hidden="true">
+                  <rect x="20" y="20" width="280" height="360" rx="140" stroke="#8C6D46" stroke-width="0.9" stroke-dasharray="3 4"/>
+                  <path d="M60 320 L60 175 C60 119.772 104.772 75 160 75 C215.228 75 260 119.772 260 175 L260 320" stroke="#171614" stroke-width="1"/>
+                  <line x1="40" y1="320" x2="280" y2="320" stroke="#171614" stroke-width="1"/>
+                  <!-- Minimalist Graduation Cap -->
+                  <path d="M160 142 L212 164 L160 186 L108 164 Z" stroke="#13294B" stroke-width="1.4" fill="#FAF8F5"/>
+                  <path d="M130 174 V196 C130 203 143 210 160 210 C177 210 190 203 190 196 V174" stroke="#13294B" stroke-width="1.3"/>
+                  <path d="M204 168 V197" stroke="#8C6D46" stroke-width="1.4"/>
+                  <circle cx="204" cy="200" r="3" fill="#8C6D46"/>
+                  <!-- Architectural Horizon Lines -->
+                  <line x1="95" y1="248" x2="225" y2="248" stroke="#D5CEC2" stroke-width="0.8"/>
+                  <line x1="115" y1="262" x2="205" y2="262" stroke="#D5CEC2" stroke-width="0.8"/>
+                  <circle cx="160" cy="290" r="2.2" fill="#8C6D46"/>
+                </svg>
+                <div class="arch-caption">
+                  <span class="arch-caption-serif">Niên khóa 2026</span>
+                  <span class="mono-small">TRUNG TÂM HỘI NGHỊ QUỐC GIA</span>
+                </div>
+              </div>
+              <img id="portraitImg" alt="Ảnh chân dung Tân Cử nhân" class="arch-photo hidden" />
+            </div>
+
+            <div class="date-stamp-row">
+              <div class="date-stamp-num">
+                <span class="stamp-day">13</span>
+                <div class="stamp-month">
+                  <span>THÁNG 12</span>
+                  <span>2026 · CHỦ NHẬT</span>
+                </div>
+              </div>
+              <div class="date-stamp-time">
+                <span class="mono-small">CHECK-IN CHỤP ẢNH</span>
+                <strong>12:00 – 13:30</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Countdown & Calendar Strip -->
+    <section class="countdown-strip" aria-label="Đếm ngược đến buổi lễ">
+      <div class="container countdown-inner">
+        <div class="countdown-label-col">
+          <span class="mono-tag">ĐẾM NGƯỢC ĐẾN NGÀY LỄ</span>
+          <p class="countdown-sub" id="countdownStatusText">Đếm ngược đến giờ đón khách &amp; chụp ảnh (12:00 · 13/12/2026)</p>
+        </div>
+
+        <div class="countdown-digits" id="countdownGrid">
+          <div class="cd-unit">
+            <span class="cd-num" id="cdDays">00</span>
+            <span class="cd-label">Ngày</span>
+          </div>
+          <span class="cd-sep" aria-hidden="true">:</span>
+          <div class="cd-unit">
+            <span class="cd-num" id="cdHours">00</span>
+            <span class="cd-label">Giờ</span>
+          </div>
+          <span class="cd-sep" aria-hidden="true">:</span>
+          <div class="cd-unit">
+            <span class="cd-num" id="cdMinutes">00</span>
+            <span class="cd-label">Phút</span>
+          </div>
+          <span class="cd-sep" aria-hidden="true">:</span>
+          <div class="cd-unit">
+            <span class="cd-num" id="cdSeconds">00</span>
+            <span class="cd-label">Giây</span>
+          </div>
+        </div>
+
+        <div class="countdown-actions">
+          <a
+            id="googleCalendarBtn"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-outline-sm"
+          >
+            + Google Calendar
+          </a>
+          <button type="button" id="downloadIcsBtn" class="btn-outline-sm">
+            ↓ Lưu lịch (.ICS)
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section I: Editorial Letter (Lời Ngỏ) -->
+    <section id="loi-ngo" class="section-block">
+      <div class="container editorial-two-col">
+        <div class="section-index">
+          <span class="mono-tag">01 / LỜI NGỎ</span>
+          <h2 class="section-heading" id="section01Heading">Một cột mốc<br /><em>đáng nhớ</em></h2>
+          <blockquote class="pull-quote" id="letterPullQuote">
+            “Một chương thanh xuân khép lại, và niềm vui sẽ nhân đôi khi có bạn ở đó chứng kiến.”
+          </blockquote>
+        </div>
+
+        <div class="letter-body">
+          <h3 class="letter-salutation" id="letterTitle">
+            Gửi những người bạn đã đi cùng mình suốt một thời thanh xuân,
+          </h3>
+          <div id="letterParagraphs" class="letter-prose"></div>
+
+          <div class="letter-info-pills">
+            <div class="info-pill-box">
+              <span class="mono-small" id="noteBox1Label">TRANG PHỤC GỢI Ý</span>
+              <p id="dressCodeText">Lịch sự, trang nhã (Khuyến khích tông Trắng / Be / Xanh Navy)</p>
+            </div>
+            <div class="info-pill-box">
+              <span class="mono-small" id="noteBox2Label">KHU GHẾ KHÁCH MỜI</span>
+              <p id="seatingNoteText">Khu ghế Khách mời &amp; Người thân: dãy NT-1, NT-2, NT-3 và khu cánh NT-4, NT-5 · Lối vào 01 &amp; 02</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section II: Program Schedule (Lịch Trình Buổi Lễ) -->
+    <section id="lich-trinh" class="section-block section-linen">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="mono-tag">02 / CHƯƠNG TRÌNH CHÍNH THỨC · 12:00 – 17:00</span>
+            <h2 class="section-heading">Lịch trình<br /><em>buổi lễ</em></h2>
+          </div>
+          <div class="section-header-aside">
+            <p id="scheduleIntroText">
+              Lịch trình theo thông báo chính thức của Trường Đại học CMC. Nếu bạn chỉ ghé qua chúc mừng và chụp ảnh cùng mình, khung giờ đẹp nhất là <strong>12:00 – 13:30</strong> hoặc sau nghi thức tung mũ lúc <strong>16:40</strong>.
+            </p>
+            <a
+              id="officialPortalLink"
+              href="https://s360.cmcu.edu.vn/graduation/d4a3c184-9f80-463d-b487-5a53cf57c044"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-link"
+            >
+              Xem thông báo gốc trên S360 CMC ↗
+            </a>
+          </div>
+        </div>
+
+        <ol class="timeline-list" id="timelineList"></ol>
+      </div>
+    </section>
+
+    <!-- Section III: Coordinate-Based Route Finder (Tọa Độ & Lộ Trình) -->
+    <section id="toa-do" class="section-block">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="mono-tag">03 / ĐỊNH VỊ TỌA ĐỘ &amp; CHỈ ĐƯỜNG</span>
+            <h2 class="section-heading">Từ chỗ bạn<br /><em>tới buổi lễ</em></h2>
+          </div>
+          <div class="section-header-aside">
+            <p>
+              Trang web sử dụng tọa độ địa lý để đo khoảng cách đường bộ thực tế, tính thời gian di chuyển dự kiến và gợi ý giờ xuất phát phù hợp nhất từ đúng vị trí bạn đang đứng.
+            </p>
+          </div>
+        </div>
+
+        <div class="route-workspace">
+          <!-- Left Control & Readout Column -->
+          <div class="route-controls">
+            <div class="control-block">
+              <button type="button" class="btn-primary btn-full" id="detectGpsBtn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+                </svg>
+                <span>Sử dụng vị trí hiện tại của tôi (GPS)</span>
+              </button>
+              <p class="helper-note" id="gpsStatusMsg">
+                Hoặc nhập địa chỉ, chọn khu vực bên dưới, hay chạm trực tiếp vào bản đồ để đặt tọa độ xuất phát.
+              </p>
+            </div>
+
+            <form class="search-location-form" id="locationSearchForm">
+              <label for="locationSearchInput" class="mono-small">TÌM ĐỊA ĐIỂM / QUẬN TẠI HÀ NỘI</label>
+              <div class="search-input-row">
+                <input
+                  type="text"
+                  id="locationSearchInput"
+                  placeholder="VD: Cầu Giấy, Ngã Tư Sở, Hồ Tây..."
+                  autocomplete="off"
+                />
+                <button type="submit" class="btn-outline-sm" id="locationSearchBtn">Tìm</button>
+              </div>
+              <ul class="search-results hidden" id="searchResultsList" role="listbox"></ul>
+            </form>
+
+            <div class="quick-chips-wrap">
+              <span class="mono-small">CHỌN NHANH ĐIỂM XUẤT PHÁT</span>
+              <div class="quick-chips" id="quickChips"></div>
+            </div>
+
+            <!-- Live Route Readout Panel -->
+            <div class="readout-card" id="routeReadoutCard">
+              <div class="readout-row">
+                <span class="readout-label">Vị trí của bạn</span>
+                <div class="readout-value">
+                  <strong id="readoutOriginName">Chưa chọn tọa độ</strong>
+                  <span class="mono-small" id="readoutOriginCoords">—</span>
+                </div>
+              </div>
+
+              <div class="readout-row">
+                <span class="readout-label">Điểm đến buổi lễ</span>
+                <div class="readout-value">
+                  <strong>Trung tâm Hội nghị Quốc gia (Cổng ĐL Thăng Long)</strong>
+                  <span class="mono-small" id="readoutDestCoords">21.00647° N, 105.78704° E</span>
+                </div>
+              </div>
+
+              <div class="readout-metrics">
+                <div class="metric-box">
+                  <span class="mono-small">KHOẢNG CÁCH</span>
+                  <strong class="metric-num" id="readoutDistance">— km</strong>
+                </div>
+                <div class="metric-box">
+                  <span class="mono-small">THỜI GIAN DỰ KIẾN</span>
+                  <strong class="metric-num" id="readoutDuration">— phút</strong>
+                </div>
+              </div>
+
+              <div class="departure-advice" id="departureAdviceBox">
+                <span class="mono-small">GỢI Ý GIỜ XUẤT PHÁT</span>
+                <p id="readoutDepartureText">
+                  Chọn hoặc định vị tọa độ để tính giờ xuất phát đẹp nhất kịp chụp ảnh lúc 12:30.
+                </p>
+              </div>
+
+              <div class="readout-actions">
+                <a
+                  id="openGmapsDirBtn"
+                  href="https://www.google.com/maps/search/?api=1&query=21.0064671,105.7870381"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-primary btn-full"
+                >
+                  Mở Google Maps dẫn đường ngay ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Interactive Minimalist Leaflet Map -->
+          <div class="route-map-panel">
+            <div class="map-toolbar">
+              <span class="mono-small">BẢN ĐỒ TƯƠNG TÁC · CHẠM ĐỂ CHỌN TỌA ĐỘ</span>
+              <button type="button" class="btn-text-sm" id="resetMapViewBtn">Căn giữa lộ trình</button>
+            </div>
+            <div id="editorialMap" aria-label="Bản đồ chỉ đường tới Trung tâm Hội nghị Quốc gia"></div>
+            <div class="map-legend">
+              <span><i class="legend-dot legend-dest"></i> Trung tâm Hội nghị Quốc gia</span>
+              <span><i class="legend-dot legend-origin"></i> Vị trí của bạn</span>
+              <span><i class="legend-line"></i> Tuyến đường gợi ý</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section IV: RSVP & Wishes Wall (Xác Nhận & Sổ Lưu Bút) -->
+    <section id="xac-nhan" class="section-block section-linen">
+      <div class="container rsvp-layout">
+        <!-- RSVP Form -->
+        <div class="rsvp-form-col">
+          <span class="mono-tag">04 / XÁC NHẬN THAM DỰ · 13/12/2026</span>
+          <h2 class="section-heading" id="rsvpHeading">Hẹn gặp bạn<br /><em>tại buổi lễ</em></h2>
+          <p class="rsvp-intro" id="rsvpIntroText">
+            Cho mình biết bạn có thể ghé chung vui vào khung giờ nào nhé, để mình chuẩn bị đón bạn thật chu đáo tại sảnh Trung tâm Hội nghị Quốc gia.
+          </p>
+
+          <form id="rsvpForm" class="rsvp-form">
+            <div class="form-field">
+              <label for="guestName">Tên của bạn <span class="req">*</span></label>
+              <input
+                type="text"
+                id="guestName"
+                name="guestName"
+                required
+                placeholder="VD: Minh Anh / Huy K22"
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="guestContact">Số điện thoại / Liên hệ (tùy chọn)</label>
+              <input
+                type="text"
+                id="guestContact"
+                name="guestContact"
+                placeholder="Để mình gọi hoặc nhắn khi tới nơi"
+              />
+            </div>
+
+            <div class="form-field">
+              <span class="field-label">Khả năng tham dự <span class="req">*</span></span>
+              <div class="radio-cards" id="rsvpRadioCards">
+                <label class="radio-card">
+                  <input type="radio" name="attendance" value="join" checked />
+                  <span>
+                    <strong>Mình chắc chắn sẽ tới!</strong>
+                    <small>Cùng chụp ảnh &amp; dự lễ chúc mừng bạn</small>
+                  </span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="attendance" value="photo" />
+                  <span>
+                    <strong>Ghé chụp ảnh đầu giờ (12:00 – 13:30)</strong>
+                    <small>Tới sớm chung vui, chụp kỷ niệm rồi xin phép về trước</small>
+                  </span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="attendance" value="remote" />
+                  <span>
+                    <strong>Bận mất rồi, gửi lời chúc từ xa nhé</strong>
+                    <small>Không tới trực tiếp được nhưng luôn cổ vũ bạn!</small>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="guestCount">Bạn đi cùng ai?</label>
+              <select id="guestCount" name="guestCount">
+                <option value="Đi một mình">Đi một mình</option>
+                <option value="Đi cùng 1 người bạn">Đi cùng 1 người bạn</option>
+                <option value="Đi nhóm bạn">Đi theo nhóm bạn</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="guestWish">Lời chúc gửi Tân Cử nhân</label>
+              <textarea
+                id="guestWish"
+                name="guestWish"
+                rows="3"
+                placeholder="Viết vài dòng nhắn nhủ hoặc hẹn giờ chụp ảnh cùng mình nhé..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary btn-full">Gửi xác nhận &amp; Lời chúc</button>
+          </form>
+
+          <!-- Confirmation Quick Share Panel (shown after submitting) -->
+          <div class="rsvp-confirm-box hidden" id="rsvpConfirmBox">
+            <p class="confirm-title">Cảm ơn bạn đã xác nhận!</p>
+            <p class="confirm-desc" id="rsvpConfirmSummary"></p>
+            <div class="confirm-actions">
+              <button type="button" class="btn-outline-sm" id="copyRsvpSummaryBtn">
+                Sao chép lời nhắn gửi mình
+              </button>
+              <a href="#" id="sendZaloRsvpBtn" target="_blank" rel="noopener noreferrer" class="btn-outline-sm">
+                Nhắn qua Zalo ↗
+              </a>
+              <a href="#" id="sendSmsRsvpBtn" class="btn-outline-sm">
+                Gửi SMS
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wishes Wall -->
+        <div class="wishes-col">
+          <div class="wishes-header">
+            <span class="mono-tag">SỔ LƯU BÚT KỶ NIỆM</span>
+            <span class="mono-small" id="wishesCountLabel">2 lời chúc</span>
+          </div>
+          <div class="wishes-feed" id="wishesFeed"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="mono-tag">TRƯỜNG ĐẠI HỌC CMC · LỄ TỐT NGHIỆP 2026</span>
+        <h2 class="footer-name" id="footerGraduateName">Tân Cử Nhân CMC</h2>
+        <p id="footerGraduateMajor">Khoa Công nghệ Thông tin &amp; Truyền thông — Khóa 2026</p>
+      </div>
+
+      <div class="footer-contact">
+        <span class="mono-small">LIÊN HỆ KHI TỚI ĐỊA ĐIỂM</span>
+        <div class="contact-links">
+          <a id="footerPhoneLink" href="tel:0987654321" class="contact-item">
+            SĐT: <span id="footerPhoneText">0987 654 321</span>
+          </a>
+          <a id="footerZaloLink" href="https://zalo.me/0987654321" target="_blank" rel="noopener noreferrer" class="contact-item">
+            Nhắn Zalo ↗
+          </a>
+          <a id="footerEmailLink" href="mailto:tancunhan@cmcu.edu.vn" class="contact-item">
+            Email: <span id="footerEmailText">tancunhan@cmcu.edu.vn</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-actions">
+        <span class="mono-small">THÔNG TIN ĐỊA ĐIỂM</span>
+        <p class="footer-note" style="color:#FAF8F5;margin-top:0;">
+          Trung tâm Hội nghị Quốc gia · Phòng Khánh tiết
+        </p>
+        <p class="footer-note">
+          Số 57 Đại lộ Thăng Long, Mễ Trì, Nam Từ Liêm, Hà Nội
+        </p>
+        <p class="footer-note">
+          Đón khách &amp; chụp ảnh: 12:00 – 13:30 · Chủ Nhật, 13/12/2026
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toastBanner" class="toast-banner" role="status" aria-live="polite"></div>
+
+  <!-- Leaflet JS & App Scripts -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

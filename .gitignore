@@ -1,0 +1,6 @@
+.netlify
+graduation.db
+graduation.db-journal
+graduation.db-shm
+graduation.db-wal
+__pycache__/
