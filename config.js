@@ -5,6 +5,9 @@
  */
 
 window.GRADUATION_CONFIG = {
+  // URL backend SQLite (VPS) dùng khi frontend chạy từ GitHub Pages hoặc static host
+  apiBaseUrl: "https://response-moderators-publisher-privilege.trycloudflare.com",
+
   // === THÔNG TIN TÂN CỬ NHÂN (BẠN CÓ THỂ SỬA TRỰC TIẾP TẠI ĐÂY) ===
   graduate: {
     fullName: "Tân Cử Nhân CMC",

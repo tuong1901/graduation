@@ -63,11 +63,22 @@
     return R * (2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a)));
   }
 
+  function resolveApiUrl(url) {
+    if (!url || !url.startsWith("/api/")) return url;
+    const isLocal =
+      window.location.hostname === "localhost" ||
+      window.location.hostname === "127.0.0.1";
+    const base = isLocal
+      ? ""
+      : String(window.GRADUATION_CONFIG?.apiBaseUrl || "").replace(/\/+$/, "");
+    return `${base}${url}`;
+  }
+
   async function fetchWithTimeout(url, options = {}, timeoutMs = 6000) {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), timeoutMs);
     try {
-      const response = await fetch(url, { ...options, signal: controller.signal });
+      const response = await fetch(resolveApiUrl(url), { ...options, signal: controller.signal });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       return await response.json();
     } finally {

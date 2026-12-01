@@ -508,12 +508,23 @@
         return $("adminPinInput").value.trim() || "1312";
       }
 
+      function resolveApiUrl(url) {
+        if (!url || !url.startsWith("/api/")) return url;
+        const isLocal =
+          window.location.hostname === "localhost" ||
+          window.location.hostname === "127.0.0.1";
+        const base = isLocal
+          ? ""
+          : String(window.GRADUATION_CONFIG?.apiBaseUrl || "").replace(/\/+$/, "");
+        return `${base}${url}`;
+      }
+
       async function apiFetch(url, options = {}) {
         const headers = {
           ...(options.headers || {}),
           "X-Admin-Pin": getPin()
         };
-        const res = await fetch(url, { ...options, headers });
+        const res = await fetch(resolveApiUrl(url), { ...options, headers });
         const json = await res.json().catch(() => ({}));
         if (!res.ok) {
           throw new Error(json.error || `HTTP ${res.status}`);
