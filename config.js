@@ -16,7 +16,7 @@ window.GRADUATION_CONFIG = {
     phone: "0987 654 321",
     zalo: "0987654321",
     email: "tancunhan@cmcu.edu.vn",
-    portraitUrl: "./portrait-chibi.jpg?v=1", // Có thể dán link ảnh chân dung của bạn (VD: "./avatar.jpg" hoặc URL ảnh)
+    portraitUrl: "./portrait.jpg?v=2", // Có thể dán link ảnh chân dung của bạn (VD: "./avatar.jpg" hoặc URL ảnh)
     letterTitle: "Gửi những người bạn đã đi cùng mình suốt một thời thanh xuân,",
     letterParagraphs: [
       "Vậy là hành trình bốn năm tại Trường Đại học CMC sắp khép lại bằng một buổi chiều thật đáng nhớ tại Trung tâm Hội nghị Quốc gia. Những ngày thức trắng chạy deadline, những buổi chiều tan học ở giảng đường, và cả những tiếng cười vô tư giữa sân trường — tất cả rồi sẽ trở thành kỷ niệm đẹp nhất của tuổi trẻ.",
