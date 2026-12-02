@@ -231,6 +231,46 @@ window.GRADUATION_CONFIG = {
           sub: "Chúc Tân Cử nhân chặng đường mới rực rỡ, hẹn dịp gặp lại sớm"
         }
       ]
+    },
+
+    thuyduong: {
+      id: "thuyduong",
+      label: "Trang mời #3 — Đàn em Nguyễn Thùy Dương",
+      eyebrow: "Thiệp mời đặc biệt · Lễ Tốt Nghiệp 2026",
+      coordBadge: "GỬI NGUYỄN THÙY DƯƠNG",
+      heroNote: "Chào Thùy Dương! Ngày 13/12 này anh chính thức tốt nghiệp rồi — nếu trưa Chủ Nhật em rảnh thì ghé Trung tâm Hội nghị Quốc gia chung vui và chụp cùng anh vài tấm ảnh kỷ niệm nhé!",
+      section01HeadingHtml: "Gửi cô em<br /><em>Thùy Dương</em>",
+      pullQuote: "Một chặng đường đại học sắp khép lại — sẽ vui hơn rất nhiều nếu hôm đó có em ghé qua chung vui!",
+      letterTitle: "Gửi Nguyễn Thùy Dương thân mến,",
+      letterParagraphs: [
+        "Vậy là quãng thời gian sinh viên tại Trường Đại học CMC của anh cũng sắp khép lại bằng buổi Lễ Tốt Nghiệp vào Chủ Nhật, ngày 13/12/2026 tại Trung tâm Hội nghị Quốc gia.",
+        "Nghĩ lại những ngày còn đi học, thật vui vì đã có dịp quen biết và đồng hành cùng một cô đàn em dễ thương, nhiệt tình như em. Trước khi bước sang chặng đường mới, anh rất muốn mời Thùy Dương hôm đó ghé qua chơi, chung vui cùng anh và lưu lại vài bức ảnh kỷ niệm thật đẹp.",
+        "Không cần quà cáp gì cầu kỳ đâu nhé — chỉ cần em sắp xếp ghé qua sảnh chính vào khung giờ 12:00 – 13:30 (hoặc ở lại tới lúc tung mũ 16:40 nếu chiều Chủ Nhật em rảnh) là anh đã thấy rất vui rồi. Tới cổng cứ nhắn cho anh ra đón liền nhé!"
+      ],
+      noteBox1Label: "GỢI Ý NHỎ CHO EM",
+      noteBox1Text: "Cứ chọn trang phục thoải mái, xinh xắn theo phong cách của em để lên hình cùng nhau thật rạng rỡ nhé!",
+      noteBox2Label: "ĐIỂM HẸN TẠI HỘI TRƯỜNG",
+      noteBox2Text: "Sảnh ngoài Phòng Khánh tiết — Trung tâm Hội nghị Quốc gia (Số 57 Đại lộ Thăng Long). Tới cổng cứ gọi hoặc nhắn Zalo là anh chạy ra đón ngay.",
+      scheduleIntro: "Khung giờ thoải mái và dễ gặp nhau nhất để chụp ảnh kỷ niệm là <strong>12:00 – 13:30</strong> ở ngoài sảnh chính. Nếu chiều Chủ Nhật em rảnh, cứ ở lại xem lễ và chờ khoảnh khắc tung mũ (<strong>16:40</strong>) cùng mọi người cho vui nhé!",
+      rsvpHeadingHtml: "Hôm đó rảnh<br /><em>ghé anh nhé</em>",
+      rsvpIntro: "Thùy Dương nhắn lại giúp anh lịch hôm 13/12 ở dưới đây nhé, để anh biết giờ ra sảnh đón em!",
+      rsvpOptions: [
+        {
+          value: "join",
+          title: "Em chắc chắn sẽ tới chụp ảnh & dự lễ chúc mừng anh!",
+          sub: "Hẹn gặp anh ngày 13/12 tại Trung tâm Hội nghị Quốc gia"
+        },
+        {
+          value: "photo",
+          title: "Em ghé khung 12:00 – 13:30 chụp ảnh & chúc mừng đầu giờ nhé",
+          sub: "Qua chung vui, chụp kỷ niệm rồi em xin phép về trước"
+        },
+        {
+          value: "remote",
+          title: "Tiếc quá hôm đó em bận mất rồi, chúc mừng anh từ xa nha!",
+          sub: "Chúc anh tốt nghiệp thật rực rỡ và thành công trên chặng đường mới"
+        }
+      ]
     }
   },
 
