@@ -16,7 +16,7 @@ window.GRADUATION_CONFIG = {
     phone: "0987 654 321",
     zalo: "0987654321",
     email: "tancunhan@cmcu.edu.vn",
-    portraitUrl: "./portrait-chibi.jpg?v=4", // Có thể dán link ảnh chân dung của bạn (VD: "./avatar.jpg" hoặc URL ảnh)
+    portraitUrl: "./portrait.jpg?v=2", // Có thể dán link ảnh chân dung của bạn (VD: "./avatar.jpg" hoặc URL ảnh)
     letterTitle: "Gửi những người bạn đã đi cùng mình suốt một thời thanh xuân,",
     letterParagraphs: [
       "Vậy là hành trình bốn năm tại Trường Đại học CMC sắp khép lại bằng một buổi chiều thật đáng nhớ tại Trung tâm Hội nghị Quốc gia. Những ngày thức trắng chạy deadline, những buổi chiều tan học ở giảng đường, và cả những tiếng cười vô tư giữa sân trường — tất cả rồi sẽ trở thành kỷ niệm đẹp nhất của tuổi trẻ.",
@@ -238,13 +238,13 @@ window.GRADUATION_CONFIG = {
       label: "Trang mời #3 — Đàn em Nguyễn Thùy Dương",
       eyebrow: "Thiệp mời đặc biệt · Lễ Tốt Nghiệp 2026",
       coordBadge: "GỬI NGUYỄN THÙY DƯƠNG",
-      heroNote: "Chào Thùy Dương! Ngày 13/12 này anh chính thức tốt nghiệp rồi — nếu trưa Chủ Nhật em rảnh thì ghé Trung tâm Hội nghị Quốc gia chung vui và chụp cùng anh vài tấm ảnh kỷ niệm nhé!",
+      heroNote: "Chào em! Ngày 13/12 này anh chính thức tốt nghiệp rồi — nếu trưa Chủ Nhật em rảnh thì ghé Trung tâm Hội nghị Quốc gia chung vui và chụp cùng anh vài tấm ảnh kỷ niệm nhé!",
       section01HeadingHtml: "Gửi đàn em<br /><em>Thùy Dương</em>",
       pullQuote: "Một chặng đường đại học sắp khép lại — sẽ vui hơn rất nhiều nếu hôm đó có em ghé qua chung vui!",
       letterTitle: "Gửi Nguyễn Thùy Dương thân mến,",
       letterParagraphs: [
         "Vậy là quãng thời gian sinh viên tại Trường Đại học CMC của anh cũng sắp khép lại bằng buổi Lễ Tốt Nghiệp vào Chủ Nhật, ngày 13/12/2026 tại Trung tâm Hội nghị Quốc gia.",
-        "Anh thấy rất vui vì đã có dịp quen biết và nói chuyện cùng một cô em dễ thương, nhiệt tình như Dương. Nhân dịp đặc biệt này, anh rất muốn mời em hôm đó ghé qua chơi, chung vui cùng anh và lưu lại vài bức ảnh kỷ niệm thật đẹp.",
+        "Anh thấy rất vui vì đã có dịp quen biết và nói chuyện cùng một cô em dễ thương, và năng nổ như Dương. Nhân dịp chắc là đặc biệt này, anh rất muốn mời em hôm đó ghé qua chơi, chung vui cùng anh và lưu lại vài bức ảnh kỷ niệm thật đẹp.",
         "Không cần quà cáp gì cầu kỳ đâu nhé — chỉ cần em sắp xếp ghé qua sảnh chính vào khung giờ 12:00 – 13:30 để anh em gặp mặt, chụp chung vài tấm hình kỷ niệm là anh đã thấy rất vui rồi (buổi lễ trong hội trường khá đông nên em cứ ghé ngoài sảnh tầm đó cho thoải mái, không cần ngồi chờ lâu đâu nhé!). Tới cổng cứ nhắn cho anh ra đón liền!"
       ],
       noteBox1Label: "GỢI Ý NHỎ CHO EM",
