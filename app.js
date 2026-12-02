@@ -129,9 +129,14 @@
     if (params.get("img")) urlOverrides.portraitUrl = params.get("img");
     if (params.get("msg")) urlOverrides.letterTitle = params.get("msg");
 
+    const cleanStored = { ...stored };
+    if (!String(cleanStored.portraitUrl || "").trim()) {
+      delete cleanStored.portraitUrl;
+    }
+
     state.graduate = {
       ...baseConfig.graduate,
-      ...stored,
+      ...cleanStored,
       ...urlOverrides
     };
   }
@@ -156,9 +161,14 @@
           if (params.get("img")) urlOverrides.portraitUrl = params.get("img");
           if (params.get("msg")) urlOverrides.letterTitle = params.get("msg");
 
+          const cleanServerGrad = { ...data.graduate };
+          if (!String(cleanServerGrad.portraitUrl || "").trim()) {
+            delete cleanServerGrad.portraitUrl;
+          }
+
           state.graduate = {
             ...baseConfig.graduate,
-            ...data.graduate,
+            ...cleanServerGrad,
             ...urlOverrides
           };
           renderProfile();
@@ -361,19 +371,26 @@
 
     // Portrait toggle (guest custom photo overrides default graduate portrait)
     const activePortrait =
-      guest && guest.photoUrl && guest.photoUrl.trim() ? guest.photoUrl.trim() : g.portraitUrl;
+      (guest && guest.photoUrl && guest.photoUrl.trim()) ||
+      (g.portraitUrl && g.portraitUrl.trim()) ||
+      (baseConfig.graduate.portraitUrl && baseConfig.graduate.portraitUrl.trim()) ||
+      "";
     const portraitImg = $("portraitImg");
     const defaultArtwork = $("defaultArtwork");
-    if (activePortrait && activePortrait.trim()) {
-      portraitImg.src = activePortrait.trim();
-      portraitImg.onload = () => {
+    if (activePortrait) {
+      const showPortrait = () => {
         portraitImg.classList.remove("hidden");
         defaultArtwork.classList.add("hidden");
       };
+      portraitImg.onload = showPortrait;
       portraitImg.onerror = () => {
         portraitImg.classList.add("hidden");
         defaultArtwork.classList.remove("hidden");
       };
+      portraitImg.src = activePortrait;
+      if (portraitImg.complete && portraitImg.naturalWidth > 0) {
+        showPortrait();
+      }
     } else {
       portraitImg.classList.add("hidden");
       defaultArtwork.classList.remove("hidden");
