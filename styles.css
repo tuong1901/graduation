@@ -822,7 +822,7 @@ body {
 }
 
 .search-input-row input,
-.form-field input,
+.form-field input:not([type="radio"]):not([type="checkbox"]),
 .form-field select,
 .form-field textarea {
   width: 100%;
@@ -837,7 +837,7 @@ body {
 }
 
 .search-input-row input:focus,
-.form-field input:focus,
+.form-field input:not([type="radio"]):not([type="checkbox"]):focus,
 .form-field select:focus,
 .form-field textarea:focus {
   outline: none;
@@ -1113,6 +1113,10 @@ body {
 }
 
 .radio-card input {
+  width: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
   flex-shrink: 0;
   margin-top: 4px;
   accent-color: var(--ink-primary);
