@@ -239,12 +239,12 @@ window.GRADUATION_CONFIG = {
       eyebrow: "Thiệp mời đặc biệt · Lễ Tốt Nghiệp 2026",
       coordBadge: "GỬI NGUYỄN THÙY DƯƠNG",
       heroNote: "Chào Thùy Dương! Ngày 13/12 này anh chính thức tốt nghiệp rồi — nếu trưa Chủ Nhật em rảnh thì ghé Trung tâm Hội nghị Quốc gia chung vui và chụp cùng anh vài tấm ảnh kỷ niệm nhé!",
-      section01HeadingHtml: "Gửi cô em<br /><em>Thùy Dương</em>",
+      section01HeadingHtml: "Gửi đàn em<br /><em>Thùy Dương</em>",
       pullQuote: "Một chặng đường đại học sắp khép lại — sẽ vui hơn rất nhiều nếu hôm đó có em ghé qua chung vui!",
       letterTitle: "Gửi Nguyễn Thùy Dương thân mến,",
       letterParagraphs: [
         "Vậy là quãng thời gian sinh viên tại Trường Đại học CMC của anh cũng sắp khép lại bằng buổi Lễ Tốt Nghiệp vào Chủ Nhật, ngày 13/12/2026 tại Trung tâm Hội nghị Quốc gia.",
-        "Nghĩ lại những ngày còn đi học, thật vui vì đã có dịp quen biết và đồng hành cùng một cô đàn em dễ thương, nhiệt tình như em. Trước khi bước sang chặng đường mới, anh rất muốn mời Thùy Dương hôm đó ghé qua chơi, chung vui cùng anh và lưu lại vài bức ảnh kỷ niệm thật đẹp.",
+        "Dù khác trường, anh vẫn thấy rất vui vì đã có dịp quen biết và nói chuyện cùng một cô em dễ thương, nhiệt tình như Thùy Dương. Nhân dịp đặc biệt này, anh rất muốn mời em hôm đó ghé qua chơi, chung vui cùng anh và lưu lại vài bức ảnh kỷ niệm thật đẹp.",
         "Không cần quà cáp gì cầu kỳ đâu nhé — chỉ cần em sắp xếp ghé qua sảnh chính vào khung giờ 12:00 – 13:30 để anh em gặp mặt, chụp chung vài tấm hình kỷ niệm là anh đã thấy rất vui rồi (buổi lễ trong hội trường khá đông nên em cứ ghé ngoài sảnh tầm đó cho thoải mái, không cần ngồi chờ lâu đâu nhé!). Tới cổng cứ nhắn cho anh ra đón liền!"
       ],
       noteBox1Label: "GỢI Ý NHỎ CHO EM",
