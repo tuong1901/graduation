@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="vi">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,8 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap"
-    rel="stylesheet"
-  />
+    rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
   <style>
     .admin-banner {
@@ -21,6 +21,7 @@
       top: 0;
       z-index: 100;
     }
+
     .admin-banner-inner {
       display: flex;
       flex-wrap: wrap;
@@ -28,12 +29,14 @@
       justify-content: space-between;
       gap: 12px;
     }
+
     .admin-pin-controls {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 8px;
     }
+
     .admin-pin-input {
       width: 110px;
       padding: 6px 10px;
@@ -44,20 +47,24 @@
       font-family: var(--font-sans);
       font-size: 0.82rem;
     }
+
     .admin-pin-input::placeholder {
       color: rgba(250, 248, 245, 0.65);
     }
+
     .admin-main {
       padding: 36px 0 80px;
       display: flex;
       flex-direction: column;
       gap: 32px;
     }
+
     .kpi-grid {
       display: grid;
       grid-template-columns: repeat(5, 1fr);
       gap: 14px;
     }
+
     .kpi-card {
       background-color: var(--bg-card);
       border: 1px solid var(--border-rule);
@@ -67,6 +74,7 @@
       flex-direction: column;
       gap: 6px;
     }
+
     .kpi-num {
       font-family: var(--font-sans);
       font-size: 1.95rem;
@@ -76,12 +84,14 @@
       font-variant-numeric: tabular-nums lining-nums;
       font-feature-settings: "tnum" 1, "lnum" 1;
     }
+
     .admin-card {
       background-color: var(--bg-card);
       border: 1px solid var(--border-rule);
       border-radius: var(--radius-sm);
       padding: 28px;
     }
+
     .admin-card-header {
       display: flex;
       flex-wrap: wrap;
@@ -92,6 +102,7 @@
       border-bottom: 1px solid var(--border-rule);
       margin-bottom: 20px;
     }
+
     .admin-card-title {
       font-family: var(--font-serif);
       font-size: 1.7rem;
@@ -99,26 +110,31 @@
       line-height: 1.25;
       margin: 6px 0 4px;
     }
+
     .admin-card-desc {
       margin: 0;
       font-size: 0.87rem;
       color: var(--ink-secondary);
     }
+
     .filter-bar {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
       align-items: center;
     }
+
     .table-wrap {
       width: 100%;
       overflow-x: auto;
     }
+
     .data-table {
       width: 100%;
       border-collapse: collapse;
       font-size: 0.86rem;
     }
+
     .data-table th {
       text-align: left;
       padding: 10px 12px;
@@ -129,12 +145,14 @@
       text-transform: uppercase;
       color: var(--ink-muted);
     }
+
     .data-table td {
       padding: 13px 12px;
       border-bottom: 1px solid var(--border-rule);
       vertical-align: top;
       color: var(--ink-primary);
     }
+
     .badge-pill {
       display: inline-block;
       padding: 3px 8px;
@@ -144,19 +162,23 @@
       background-color: var(--accent-cmc-soft);
       color: var(--accent-cmc);
     }
+
     .badge-pill.is-photo {
       background-color: var(--accent-bronze-soft);
       color: var(--accent-bronze);
     }
+
     .badge-pill.is-remote {
       background-color: #EFECE6;
       color: var(--ink-secondary);
     }
+
     .badge-sample {
       font-size: 0.68rem;
       color: var(--ink-muted);
       margin-left: 6px;
     }
+
     .btn-danger-sm {
       background: transparent;
       border: 1px solid #D9B7B0;
@@ -166,14 +188,17 @@
       border-radius: var(--radius-sm);
       cursor: pointer;
     }
+
     .btn-danger-sm:hover {
       background-color: #FDF3F1;
     }
+
     .pages-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
       gap: 18px;
     }
+
     .page-preview-card {
       background-color: var(--bg-paper);
       border: 1px solid var(--border-rule);
@@ -184,6 +209,7 @@
       justify-content: space-between;
       gap: 14px;
     }
+
     .page-preview-card h3 {
       margin: 6px 0 8px;
       font-family: var(--font-serif);
@@ -191,12 +217,14 @@
       font-weight: 500;
       line-height: 1.3;
     }
+
     .page-preview-card p {
       margin: 0;
       font-size: 0.85rem;
       color: var(--ink-secondary);
       line-height: 1.55;
     }
+
     .page-preview-actions {
       display: flex;
       flex-wrap: wrap;
@@ -204,17 +232,20 @@
       padding-top: 8px;
       border-top: 1px solid var(--border-rule);
     }
+
     .admin-form-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 14px;
     }
+
     .ranges-list {
       display: flex;
       flex-direction: column;
       gap: 10px;
       margin-bottom: 22px;
     }
+
     .range-row {
       display: flex;
       flex-wrap: wrap;
@@ -227,6 +258,7 @@
       border-radius: var(--radius-sm);
       font-size: 0.85rem;
     }
+
     .empty-state {
       padding: 24px;
       text-align: center;
@@ -236,15 +268,18 @@
       border: 1px dashed var(--border-rule);
       border-radius: var(--radius-sm);
     }
+
     .tabular-text {
       font-variant-numeric: tabular-nums lining-nums;
       font-feature-settings: "tnum" 1, "lnum" 1;
     }
+
     @media (max-width: 980px) {
       .kpi-grid {
         grid-template-columns: repeat(2, 1fr);
       }
     }
+
     @media (max-width: 720px) {
       .admin-form-grid {
         grid-template-columns: 1fr;
@@ -252,17 +287,21 @@
     }
   </style>
 </head>
+
 <body>
   <div class="admin-banner">
     <div class="container admin-banner-inner">
-      <span><strong>TRANG QUẢN TRỊ (SQLite Database)</strong> — Khách mời chỉ truy cập vào <code>index.html</code>.</span>
+      <span><strong>TRANG QUẢN TRỊ (SQLite Database)</strong> — Khách mời chỉ truy cập vào
+        <code>index.html</code>.</span>
       <div class="admin-pin-controls">
         <label for="adminPinInput" style="font-size:0.78rem;opacity:0.85;">Mã PIN:</label>
         <input type="password" id="adminPinInput" class="admin-pin-input" placeholder="1312" />
-        <button type="button" id="refreshDashboardBtn" class="btn-outline-sm" style="color:#FAF8F5;border-color:rgba(250,248,245,0.4);">
+        <button type="button" id="refreshDashboardBtn" class="btn-outline-sm"
+          style="color:#FAF8F5;border-color:rgba(250,248,245,0.4);">
           ↻ Làm mới
         </button>
-        <a href="./index.html" target="_blank" rel="noopener noreferrer" class="btn-outline-sm" style="color:#FAF8F5;border-color:rgba(250,248,245,0.4);">
+        <a href="./index.html" target="_blank" rel="noopener noreferrer" class="btn-outline-sm"
+          style="color:#FAF8F5;border-color:rgba(250,248,245,0.4);">
           Mở trang khách mời ↗
         </a>
       </div>
@@ -307,7 +346,8 @@
           <span class="mono-tag">01 / DANH SÁCH KHÁCH XÁC NHẬN THAM DỰ (TỪ DATABASE)</span>
           <h1 class="admin-card-title">Xác nhận &amp; Lời chúc của bạn bè</h1>
           <p class="admin-card-desc">
-            Mọi xác nhận bạn bè gửi trên trang mời sẽ tự động lưu vào <code>graduation.db</code> và hiển thị ngay tại đây.
+            Mọi xác nhận bạn bè gửi trên trang mời sẽ tự động lưu vào <code>graduation.db</code> và hiển thị ngay tại
+            đây.
           </p>
         </div>
         <div class="filter-bar">
@@ -328,7 +368,8 @@
           <span class="mono-tag">02 / TỌA ĐỘ KHÁCH ĐÃ MỞ LINK &amp; QUẢN LÝ RANGE MỜI RIÊNG</span>
           <h2 class="admin-card-title">Nhật ký tọa độ &amp; Gán trang mời trong Database</h2>
           <p class="admin-card-desc">
-            Khi bạn bè mở phong bì và bật vị trí, tọa độ của họ sẽ hiện ở bảng dưới để bạn bấm 1 chạm gán vào Range mời riêng (<code>cap3</code>, v.v.).
+            Khi bạn bè mở phong bì và bật vị trí, tọa độ của họ sẽ hiện ở bảng dưới để bạn bấm 1 chạm gán vào Range mời
+            riêng (<code>cap3</code>, v.v.).
           </p>
         </div>
         <button type="button" class="btn-danger-sm" id="clearCheckinsBtn">Xóa toàn bộ nhật ký tọa độ</button>
@@ -432,7 +473,8 @@
         <div>
           <span class="mono-tag">04 / THÔNG TIN TÂN CỬ NHÂN (LƯU TRONG DATABASE)</span>
           <h2 class="admin-card-title">Cập nhật thông tin của bạn</h2>
-          <p class="admin-card-desc">Lưu trực tiếp vào Database để tất cả khách mời mở link đều thấy thông tin mới nhất.</p>
+          <p class="admin-card-desc">Lưu trực tiếp vào Database để tất cả khách mời mở link đều thấy thông tin mới nhất.
+          </p>
         </div>
       </div>
 
@@ -468,7 +510,7 @@
 
   <div id="toastBanner" class="toast-banner" role="status" aria-live="polite"></div>
 
-  <script src="./config.js?v=20261202-4"></script>
+  <script src="./config.js?v=20261203-1"></script>
   <script>
     (() => {
       "use strict";
@@ -582,18 +624,18 @@
             </thead>
             <tbody>
               ${rows
-                .map((r) => {
-                  const pillClass =
-                    r.attendance === "photo"
-                      ? "is-photo"
-                      : r.attendance === "remote"
-                        ? "is-remote"
-                        : "";
-                  const coordHtml =
-                    typeof r.lat === "number" && typeof r.lng === "number"
-                      ? `<a href="https://maps.google.com/?q=${r.lat},${r.lng}" target="_blank" rel="noopener noreferrer" class="text-link tabular-text" style="font-size:0.78rem;">${r.lat.toFixed(4)}, ${r.lng.toFixed(4)} ↗</a>`
-                      : '<span style="color:var(--ink-muted);">Không bật GPS</span>';
-                  return `
+            .map((r) => {
+              const pillClass =
+                r.attendance === "photo"
+                  ? "is-photo"
+                  : r.attendance === "remote"
+                    ? "is-remote"
+                    : "";
+              const coordHtml =
+                typeof r.lat === "number" && typeof r.lng === "number"
+                  ? `<a href="https://maps.google.com/?q=${r.lat},${r.lng}" target="_blank" rel="noopener noreferrer" class="text-link tabular-text" style="font-size:0.78rem;">${r.lat.toFixed(4)}, ${r.lng.toFixed(4)} ↗</a>`
+                  : '<span style="color:var(--ink-muted);">Không bật GPS</span>';
+              return `
                     <tr>
                       <td>
                         <strong>${escapeHtml(r.name)}</strong>
@@ -619,8 +661,8 @@
                       </td>
                     </tr>
                   `;
-                })
-                .join("")}
+            })
+            .join("")}
             </tbody>
           </table>
         `;
@@ -648,8 +690,8 @@
             </thead>
             <tbody>
               ${rows
-                .map(
-                  (c) => `
+            .map(
+              (c) => `
                 <tr>
                   <td class="tabular-text" style="white-space:nowrap;font-size:0.8rem;">${escapeHtml(formatDateTime(c.createdAt))}</td>
                   <td>
@@ -674,8 +716,8 @@
                   </td>
                 </tr>
               `
-                )
-                .join("")}
+            )
+            .join("")}
             </tbody>
           </table>
         `;
@@ -744,7 +786,7 @@
         } catch (err) {
           alertBox.classList.remove("hidden");
           $("adminAlertTitle").textContent = "Không tải được dữ liệu Database";
-          $("adminAlertDesc").textContent = `${err.message}. Đảm bảo bạn đang chạy máy chủ server.py và nhập đúng mã PIN quản trị (mặc định: 1312).`;
+          $("adminAlertDesc").textContent = `${err.message}. Đảm bảo bạn đang chạy máy chủ server.py và nhập đúng mã PIN quản trị.`;
         }
       }
 
@@ -1018,4 +1060,5 @@
     })();
   </script>
 </body>
+
 </html>

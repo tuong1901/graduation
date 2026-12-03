@@ -271,6 +271,86 @@ window.GRADUATION_CONFIG = {
           sub: "Chúc anh tốt nghiệp thật rực rỡ và thành công trên chặng đường mới"
         }
       ]
+    },
+
+    trang: {
+      id: "trang",
+      label: "Trang mời #4 — Bạn cấp 3 Hoàng Thị Trang",
+      eyebrow: "Thiệp mời hội bạn cấp 3 · Lễ Tốt Nghiệp 2026",
+      coordBadge: "GỬI HOÀNG THỊ TRANG",
+      heroNote: "Trang ơi, thoắt cái mà mình cũng tốt nghiệp đại học rồi! Trưa Chủ Nhật 13/12 rảnh thì ghé Trung tâm Hội nghị Quốc gia chơi với mình và hội cấp 3 một lúc, chụp vài kiểu ảnh kỷ niệm nhé!",
+      section01HeadingHtml: "Gửi cô bạn<br /><em>Hoàng Thị Trang</em>",
+      pullQuote: "Chẳng mấy khi có dịp hội cấp 3 tụ họp đông đủ — trưa Chủ Nhật rảnh ghé qua góp vui cùng mình nha!",
+      letterTitle: "Gửi Hoàng Thị Trang,",
+      letterParagraphs: [
+        "Từ hồi ra trường cấp 3 tới giờ, mỗi đứa một nơi một lịch trình riêng nên cũng ít dịp gặp lại cả nhóm đầy đủ. Vậy mà thoắt cái mình cũng sắp khép lại 4 năm sinh viên tại Trường Đại học CMC rồi.",
+        "Trưa Chủ Nhật ngày 13/12/2026 tới đây, trường mình tổ chức Lễ Tốt Nghiệp tại Trung tâm Hội nghị Quốc gia. Mình gửi thiệp mời này rủ Trang hôm đó nếu rảnh thì ghé qua chơi cho vui, anh em bạn bè gặp mặt hỏi thăm nhau và chụp chung mấy tấm hình kỷ niệm.",
+        "Khung giờ thoải mái và dễ gặp nhất là 12:00 – 13:30 ở ngoài sảnh chính (trong hội trường khá đông nên cậu chỉ cần tạt qua ngoài sảnh tầm đó chơi với mọi người là vui lắm rồi, không cần ngồi chờ lâu đâu!). Tới cổng cứ nhắn mình ra đón liền nhé."
+      ],
+      noteBox1Label: "GỢI Ý NHỎ",
+      noteBox1Text: "Cứ ăn mặc thoải mái, xinh tươi theo gu của cậu để lên hình cùng hội bạn cấp 3 thật rạng rỡ nhé!",
+      noteBox2Label: "ĐIỂM HẸN DỄ GẶP",
+      noteBox2Text: "Sảnh ngoài Phòng Khánh tiết — Trung tâm Hội nghị Quốc gia (Số 57 Đại lộ Thăng Long). Tới cổng cứ nháy máy hoặc nhắn Zalo mình chạy ra đón.",
+      scheduleIntro: "Khung giờ lý tưởng nhất để gặp mặt và chụp ảnh cùng nhau là <strong>12:00 – 13:30</strong> ở ngoài sảnh chính. Còn nếu chiều Chủ Nhật tiện đường, tầm <strong>16:40</strong> ghé ngoài sảnh lúc kết lễ tung mũ cũng vui lắm!",
+      rsvpHeadingHtml: "Hôm đó rảnh<br /><em>ghé chơi nha</em>",
+      rsvpIntro: "Trang nhắn lại giúp mình lịch hôm 13/12 ở dưới đây nhé, để mình biết giờ ra sảnh đón cậu!",
+      rsvpOptions: [
+        {
+          value: "photo",
+          title: "Okê, trưa 12:00 – 13:30 mình ghé qua chơi & chụp ảnh nhé!",
+          sub: "Qua gặp mặt hội bạn, làm vài kiểu ảnh kỷ niệm cho vui"
+        },
+        {
+          value: "join",
+          title: "Mình ghé ngoài sảnh chung vui (đầu giờ hoặc lúc kết lễ 16:40)",
+          sub: "Chủ Nhật rảnh nên linh động qua chúc mừng bạn tốt nghiệp"
+        },
+        {
+          value: "remote",
+          title: "Hôm đó mình kẹt lịch mất rồi, chúc mừng từ xa nha!",
+          sub: "Hẹn kèo tụ họp cà phê bù cùng nhóm sau lễ tốt nghiệp nhé"
+        }
+      ]
+    },
+
+    yennhi: {
+      id: "yennhi",
+      label: "Trang mời #5 — Bạn thân cấp 3 Nguyễn Thị Yến Nhi",
+      eyebrow: "Thiệp mời tri kỷ cấp 3 · Lễ Tốt Nghiệp 2026",
+      coordBadge: "GỬI NGUYỄN THỊ YẾN NHI",
+      heroNote: "Nhi ơi, ngày 13/12 này mình chính thức tốt nghiệp rồi. Với một người bạn đã chơi cùng từ hồi cấp 3 tới giờ, sẽ rất vui nếu hôm đó cậu ghé Trung tâm Hội nghị Quốc gia chụp cùng mình vài tấm ảnh kỷ niệm!",
+      section01HeadingHtml: "Gửi người bạn thân<br /><em>Yến Nhi</em>",
+      pullQuote: "Có những tình bạn đi qua nhiều năm tháng vẫn luôn đáng quý — rất mong có cậu góp mặt trong ngày khép lại thời sinh viên của mình.",
+      letterTitle: "Gửi Nguyễn Thị Yến Nhi,",
+      letterParagraphs: [
+        "Nhìn lại chặng đường từ những năm cấp 3 tới tận bây giờ, thật sự thấy may mắn vì vẫn giữ được sự kết nối và coi nhau như những người bạn thân thiết, hiểu chuyện. Thoắt cái mà mình cũng sắp hoàn thành 4 năm đại học tại Trường Đại học CMC rồi.",
+        "Chủ Nhật ngày 13/12/2026 tới đây là Lễ Tốt Nghiệp của mình tại Trung tâm Hội nghị Quốc gia. Ngày đánh dấu một cột mốc mới sẽ trọn vẹn và đáng nhớ hơn nhiều nếu có Nhi ghé qua chung vui, trò chuyện một chút và chụp cùng mình vài bức ảnh kỷ niệm.",
+        "Không cần quà cáp gì cầu kỳ đâu nhé — khung giờ thoải mái nhất là 12:00 – 13:30 ở ngoài sảnh chính (bên trong hội trường khá đông chỗ nên cậu chỉ cần tạt qua ngoài sảnh tầm đó là vừa đẹp, không phải chờ lâu). Tới nơi cứ nhắn mình ra đón ngay."
+      ],
+      noteBox1Label: "GỢI Ý NHỎ",
+      noteBox1Text: "Chọn bộ đồ nào cậu thấy thoải mái và tự tin nhất để tụi mình có vài tấm ảnh kỷ niệm thật đẹp trong ngày đặc biệt này nhé!",
+      noteBox2Label: "ĐIỂM HẸN TẠI HỘI TRƯỜNG",
+      noteBox2Text: "Sảnh ngoài Phòng Khánh tiết — Trung tâm Hội nghị Quốc gia (Số 57 Đại lộ Thăng Long). Tới cổng cứ nhắn hoặc gọi là mình ra đón liền.",
+      scheduleIntro: "Khung giờ dễ gặp và thoải mái trò chuyện, chụp ảnh nhất là <strong>12:00 – 13:30</strong> ngoài sảnh chính. Nếu chiều Chủ Nhật tiện thì tầm <strong>16:40</strong> ghé lại ngoài sảnh lúc kết lễ tung mũ cũng rất vui nhé!",
+      rsvpHeadingHtml: "Hẹn gặp Nhi<br /><em>ngày 13/12 nhé</em>",
+      rsvpIntro: "Cậu báo giúp mình một tiếng ở dưới đây để hôm đó mình chủ động căn giờ ra sảnh đón cậu nha!",
+      rsvpOptions: [
+        {
+          value: "photo",
+          title: "Okê, trưa 12:00 – 13:30 mình ghé qua chụp ảnh & chúc mừng nhé!",
+          sub: "Qua gặp mặt nói chuyện và lưu vài tấm ảnh kỷ niệm ngoài sảnh"
+        },
+        {
+          value: "join",
+          title: "Mình ghé ngoài sảnh chung vui (đầu giờ hoặc lúc kết lễ 16:40)",
+          sub: "Rảnh Chủ Nhật nên linh động ghé chúc mừng ngày tốt nghiệp"
+        },
+        {
+          value: "remote",
+          title: "Tiếc quá hôm đó mình bận mất rồi, chúc mừng từ xa nha!",
+          sub: "Chúc Tân Cử nhân chặng đường mới thật nhiều niềm vui & thành công"
+        }
+      ]
     }
   },
 
