@@ -6,7 +6,7 @@
 
 window.GRADUATION_CONFIG = {
   // URL backend SQLite (VPS) dùng khi frontend chạy từ GitHub Pages hoặc static host
-  apiBaseUrl: "https://skills-knights-rates-tax.trycloudflare.com",
+  apiBaseUrl: "https://constant-loud-collins-babies.trycloudflare.com",
 
   // === THÔNG TIN TÂN CỬ NHÂN (BẠN CÓ THỂ SỬA TRỰC TIẾP TẠI ĐÂY) ===
   graduate: {
