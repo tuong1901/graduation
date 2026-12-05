@@ -1432,12 +1432,37 @@ body {
 }
 
 @media (max-width: 680px) {
+  .masthead-inner {
+    flex-direction: column;
+    padding: 10px 0;
+    min-height: auto;
+    gap: 8px;
+  }
+
+  .masthead-nav {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+  }
+
   .masthead-nav a {
-    display: none;
+    display: inline-block;
+    font-size: 0.78rem;
+    padding: 2px 4px;
   }
 
   .hero-section {
-    padding: 32px 0 48px;
+    padding: 20px 0 32px;
+  }
+
+  .hero-grid,
+  .editorial-two-col,
+  .section-header-split,
+  .route-workspace,
+  .rsvp-layout,
+  .footer-grid {
+    gap: 24px;
   }
 
   .graduate-byline {
@@ -1457,7 +1482,19 @@ body {
   }
 
   .section-block {
-    padding: 56px 0;
+    padding: 36px 0;
+  }
+
+  .timeline-list {
+    gap: 12px;
+  }
+
+  .timeline-card {
+    padding: 16px;
+  }
+
+  #editorialMap {
+    min-height: 250px;
   }
 
   .countdown-digits {
@@ -1466,7 +1503,7 @@ body {
   }
 
   .arch-canvas {
-    min-height: 320px;
+    min-height: 280px;
   }
 }
 
