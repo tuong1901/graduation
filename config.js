@@ -276,39 +276,38 @@ window.GRADUATION_CONFIG = {
     trang: {
       id: "trang",
       label: "Trang mời #4 — Bạn cấp 3 Hoàng Thị Trang",
-      eyebrow: "Thiệp mời hội bạn cấp 3 · Lễ Tốt Nghiệp 2026",
+      eyebrow: "Thiệp mời bạn cấp 3 · Lễ Tốt Nghiệp 2026",
       coordBadge: "GỬI HOÀNG THỊ TRANG",
-      heroNote: "Trang ơi, 13/12 này mình tốt nghiệp rồi! Nếu trưa Chủ Nhật cậu thật sự rảnh và tiện đường thì ghé qua chơi với mình và hội cấp 3 một lúc cho vui nhé — hoàn toàn thoải mái, không có gì phải ngại nếu bận đâu!",
-      section01HeadingHtml: "Gửi cô bạn<br /><em>Hoàng Thị Trang</em>",
-      pullQuote: "Chỉ cần lúc nào thật sự rảnh và tiện đường thì ghé qua chơi cho vui — không có gì phải cố thu xếp hay ngại đâu nhé!",
+      heroNote: "Trang ơi, 13/12 này mình tốt nghiệp rồi! Nếu trưa Chủ Nhật thật sự rảnh và tiện đường thì ghé ngoài sảnh chơi với hội cấp 3 một lúc cho vui nhé — bận thì cứ thoải mái ở nhà nha!",
+      section01HeadingHtml: "Gửi bạn<br /><em>Hoàng Thị Trang</em>",
+      pullQuote: "Rảnh và tiện đường thì ghé chơi một lúc cho vui, không có gì phải ngại nếu bận đâu nha!",
       letterTitle: "Gửi Hoàng Thị Trang,",
       letterParagraphs: [
-        "Từ hồi ra trường cấp 3 tới giờ, mỗi đứa một nơi một lịch trình riêng nên cũng ít dịp gặp lại cả nhóm đầy đủ. Vậy mà thoắt cái mình cũng sắp khép lại 4 năm sinh viên tại Trường Đại học CMC rồi.",
-        "Trưa Chủ Nhật ngày 13/12/2026 tới đây, trường mình tổ chức Lễ Tốt Nghiệp tại Trung tâm Hội nghị Quốc gia. Mình gửi thiệp mời này rủ Trang cho vui — nhấn mạnh trước là nếu hôm đó cậu thật sự rảnh rỗi và tiện đường thì tạt qua chơi với mình và mọi người một lúc, còn nếu bận việc hay ngại đi xa thì cứ nghỉ ngơi thoải mái, đừng cố thu xếp kẻo mệt nha!",
-        "Nếu tiện ghé, khung giờ dễ gặp nhất là 12:00 – 13:30 ở ngoài sảnh chính (bên trong hội trường khá đông nên chỉ cần tạt qua ngoài sảnh tầm đó chụp vài tấm ảnh rồi về cho nhẹ nhàng, không cần ngồi chờ lâu đâu). Tới cổng cứ nhắn mình ra đón liền nhé."
+        "Trưa Chủ Nhật 13/12/2026 mình làm Lễ Tốt Nghiệp ở Trung tâm Hội nghị Quốc gia. Nếu hôm đó Trang thật sự rảnh và tiện đường thì tạt qua chơi với mình và hội cấp 3 một lúc, chụp vài tấm ảnh kỷ niệm cho vui nhé!",
+        "Bọn mình gặp nhau ngoài sảnh chính tầm 12:00 – 13:30 cho thoải mái (không cần ngồi chờ trong hội trường đâu). Còn nếu bận thì cứ nghỉ ngơi ở nhà, tuyệt đối đừng cố thu xếp nhé!"
       ],
       noteBox1Label: "GỢI Ý NHỎ",
-      noteBox1Text: "Chỉ cần thật sự rảnh và tiện hãy ghé nhé; trang phục cứ thoải mái tự nhiên theo gu của cậu là đẹp nhất rồi!",
-      noteBox2Label: "ĐIỂM HẸN DỄ GẶP",
-      noteBox2Text: "Sảnh ngoài Phòng Khánh tiết — Trung tâm Hội nghị Quốc gia (Số 57 Đại lộ Thăng Long). Tới cổng cứ nháy máy hoặc nhắn Zalo mình chạy ra đón.",
-      scheduleIntro: "Nếu hôm đó cậu thật sự rảnh và tiện đường thì ghé ngoài sảnh chính tầm <strong>12:00 – 13:30</strong> chơi một lúc cho vui nhé (hoặc tầm <strong>16:40</strong> nếu tiện đường qua lúc tan lễ). Hoàn toàn thoải mái, không áp lực gì đâu nha!",
+      noteBox1Text: "Rảnh và tiện hãy ghé nhé, cứ mặc đồ thoải mái tự nhiên là đẹp rồi!",
+      noteBox2Label: "ĐIỂM HẸN",
+      noteBox2Text: "Sảnh Phòng Khánh tiết — Trung tâm Hội nghị Quốc gia (57 Đại lộ Thăng Long). Tới cổng nhắn mình ra đón.",
+      scheduleIntro: "Nếu thật sự rảnh và tiện đường, ghé ngoài sảnh tầm <strong>12:00 – 13:30</strong> chơi một lúc nhé (hoặc <strong>16:40</strong> lúc tan lễ).",
       rsvpHeadingHtml: "Rảnh và tiện thì<br /><em>ghé chơi nha</em>",
-      rsvpIntro: "Nếu thật sự rảnh và tiện, Trang nhắn giúp mình một tiếng ở dưới đây nha — còn nếu bận cứ chọn gửi lời chúc từ xa cho thoải mái, đừng ngại gì nhé!",
+      rsvpIntro: "Trang chọn giúp mình ở dưới cho dễ căn giờ nhé — bận cứ chọn ở xa, thoải mái nha!",
       rsvpOptions: [
         {
           value: "photo",
-          title: "Trưa 12:00 – 13:30 mình rảnh & tiện đường, ghé qua chơi một lúc nhé!",
-          sub: "Qua gặp mặt hội bạn, làm vài kiểu ảnh kỷ niệm cho vui"
+          title: "12:00 – 13:30 mình rảnh & tiện, ghé chơi một lúc nhé!",
+          sub: "Qua gặp hội bạn và chụp vài tấm ảnh kỷ niệm"
         },
         {
           value: "join",
           title: "Chủ Nhật mình rảnh, linh động ghé ngoài sảnh (đầu giờ hoặc 16:40)",
-          sub: "Tiện đường qua chúc mừng bạn tốt nghiệp cho vui"
+          sub: "Tiện đường qua chúc mừng cho vui"
         },
         {
           value: "remote",
           title: "Hôm đó mình bận / không tiện qua rồi, chúc mừng từ xa nha!",
-          sub: "Hoàn toàn thoải mái, hẹn kèo cà phê bù cùng nhóm sau nhé"
+          sub: "Hẹn kèo cà phê bù cùng nhóm sau nhé"
         }
       ]
     },
@@ -316,39 +315,38 @@ window.GRADUATION_CONFIG = {
     yennhi: {
       id: "yennhi",
       label: "Trang mời #5 — Bạn thân cấp 3 Nguyễn Thị Yến Nhi",
-      eyebrow: "Thiệp mời tri kỷ cấp 3 · Lễ Tốt Nghiệp 2026",
+      eyebrow: "Thiệp mời bạn cấp 3 · Lễ Tốt Nghiệp 2026",
       coordBadge: "GỬI NGUYỄN THỊ YẾN NHI",
-      heroNote: "Nhi ơi, 13/12 này mình tốt nghiệp rồi. Nếu hôm đó cậu thật sự rảnh và tiện đường thì ghé Trung tâm Hội nghị Quốc gia chơi một lúc, chụp vài tấm ảnh kỷ niệm cho vui nhé — còn nếu bận thì hoàn toàn không sao đâu nha!",
-      section01HeadingHtml: "Gửi người bạn thân<br /><em>Yến Nhi</em>",
-      pullQuote: "Mình chỉ muốn rủ nhẹ nhàng vậy thôi — nếu thật sự rảnh rỗi và tiện đường thì ghé qua chơi cho vui, tuyệt đối đừng thấy áp lực hay phải cố sắp xếp gì nha!",
+      heroNote: "Nhi ơi, 13/12 này mình tốt nghiệp rồi. Nếu hôm đó cậu thật sự rảnh và tiện đường thì ghé ngoài sảnh chụp cùng mình vài tấm ảnh cho vui nhé — bận thì hoàn toàn không sao đâu!",
+      section01HeadingHtml: "Gửi bạn thân<br /><em>Yến Nhi</em>",
+      pullQuote: "Chỉ rủ nhẹ nhàng vậy thôi — thật sự rảnh và tiện thì ghé qua chơi, đừng áp lực hay cố sắp xếp gì nha!",
       letterTitle: "Gửi Nguyễn Thị Yến Nhi,",
       letterParagraphs: [
-        "Nhìn lại chặng đường từ những năm cấp 3 tới tận bây giờ, thật sự thấy may mắn vì vẫn giữ được sự kết nối và coi nhau như những người bạn thân thiết, hiểu chuyện. Thoắt cái mà mình cũng sắp hoàn thành 4 năm đại học tại Trường Đại học CMC rồi.",
-        "Chủ Nhật ngày 13/12/2026 tới đây là Lễ Tốt Nghiệp của mình tại Trung tâm Hội nghị Quốc gia. Mình gửi lời mời này để Nhi biết và nếu hôm đó cậu thật sự rảnh, lại tiện đường đi lại thì ghé qua chơi một chút, chụp vài tấm ảnh kỷ niệm cho vui — còn nếu cuối tuần cậu có lịch riêng, bận việc hay ngại đi xa thì cứ thoải mái ở nhà nghỉ ngơi, gửi lời chúc từ xa là mình đã rất quý rồi.",
-        "Nếu tiện ghé, khung giờ thoải mái nhất là 12:00 – 13:30 ở ngoài sảnh chính (bên trong hội trường khá đông chỗ nên chỉ cần tạt qua ngoài sảnh tầm đó nói chuyện một lúc là vừa đẹp, không phải chờ lâu). Tới nơi cứ nhắn mình ra đón ngay."
+        "Chủ Nhật 13/12/2026 mình làm Lễ Tốt Nghiệp ở Trung tâm Hội nghị Quốc gia. Nếu hôm đó Nhi thật sự rảnh và tiện đường thì ghé qua chơi một chút, chụp cùng mình vài tấm ảnh kỷ niệm cho vui nhé!",
+        "Chỉ cần tạt qua ngoài sảnh chính tầm 12:00 – 13:30 là vừa đẹp (không cần chờ trong hội trường đâu). Còn nếu bận hay ngại đi xa thì cứ ở nhà nghỉ ngơi, gửi lời chúc từ xa là mình đã rất quý rồi!"
       ],
       noteBox1Label: "GỢI Ý NHỎ",
-      noteBox1Text: "Hoàn toàn không cần quà cáp hay câu nệ gì đâu nhé — chỉ cần rảnh và tiện thì ghé qua chụp tấm ảnh kỷ niệm là vui rồi!",
-      noteBox2Label: "ĐIỂM HẸN TẠI HỘI TRƯỜNG",
-      noteBox2Text: "Sảnh ngoài Phòng Khánh tiết — Trung tâm Hội nghị Quốc gia (Số 57 Đại lộ Thăng Long). Tới cổng cứ nhắn hoặc gọi là mình ra đón liền.",
-      scheduleIntro: "Nếu hôm đó cậu thật sự rảnh và tiện đường thì ghé ngoài sảnh chính tầm <strong>12:00 – 13:30</strong> (hoặc tầm <strong>16:40</strong> lúc kết lễ) chơi một lúc cho vui nhé — không cần gượng ép hay cố thu xếp nếu bận đâu nha!",
+      noteBox1Text: "Không cần quà cáp gì đâu nhé — chỉ cần rảnh và tiện thì ghé chụp tấm ảnh là vui rồi!",
+      noteBox2Label: "ĐIỂM HẸN",
+      noteBox2Text: "Sảnh Phòng Khánh tiết — Trung tâm Hội nghị Quốc gia (57 Đại lộ Thăng Long). Tới nơi nhắn mình ra đón liền.",
+      scheduleIntro: "Nếu thật sự rảnh và tiện đường, ghé ngoài sảnh tầm <strong>12:00 – 13:30</strong> (hoặc <strong>16:40</strong> lúc tan lễ) chơi một lúc nhé!",
       rsvpHeadingHtml: "Nếu rảnh và tiện<br /><em>ghé chơi nhé</em>",
-      rsvpIntro: "Cậu báo giúp mình ở dưới đây cho dễ căn giờ nhé — nếu bận cứ chọn gửi lời chúc từ xa, hoàn toàn thoải mái đừng ngại gì nha!",
+      rsvpIntro: "Cậu báo giúp mình ở dưới nhé — bận cứ chọn chúc mừng từ xa cho thoải mái nha!",
       rsvpOptions: [
         {
           value: "photo",
-          title: "Trưa 12:00 – 13:30 mình rảnh & tiện, ghé qua chụp ảnh cho vui nhé!",
-          sub: "Qua gặp mặt nói chuyện một lúc ngoài sảnh rồi về cho nhẹ nhàng"
+          title: "12:00 – 13:30 mình rảnh & tiện, ghé chụp ảnh cho vui nhé!",
+          sub: "Qua gặp mặt nói chuyện một lúc ngoài sảnh"
         },
         {
           value: "join",
           title: "Chủ Nhật mình rảnh, linh động ghé ngoài sảnh (đầu giờ hoặc 16:40)",
-          sub: "Tiện đường qua chúc mừng bạn tốt nghiệp cho vui"
+          sub: "Tiện đường qua chúc mừng tốt nghiệp"
         },
         {
           value: "remote",
           title: "Hôm đó mình bận / không tiện qua rồi, chúc mừng từ xa nha!",
-          sub: "Chúc Tân Cử nhân chặng đường mới thật nhiều niềm vui & thành công"
+          sub: "Chúc Tân Cử nhân chặng đường mới thật nhiều niềm vui"
         }
       ]
     }
