@@ -11,8 +11,8 @@ window.GRADUATION_CONFIG = {
   // === THÔNG TIN TÂN CỬ NHÂN (BẠN CÓ THỂ SỬA TRỰC TIẾP TẠI ĐÂY) ===
   graduate: {
     fullName: "Tân Cử Nhân CMC",
-    major: "Khoa Công nghệ Thông tin & Truyền thông — Khóa 2026",
-    cohort: "NIÊN KHÓA 2022 – 2026",
+    major: "Khoa Công nghệ Thông tin & Truyền thông — Khóa 2",
+    cohort: "NIÊN KHÓA 2023 – 2026",
     phone: "0987 654 321",
     zalo: "0987654321",
     email: "tancunhan@cmcu.edu.vn",
@@ -320,7 +320,7 @@ window.GRADUATION_CONFIG = {
       eyebrow: "Thiệp mời bạn cấp 3 · Lễ Tốt Nghiệp 2026",
       coordBadge: "GỬI NGUYỄN THỊ YẾN NHI",
       heroNote: "Nhi ơi, 13/12 này mình tốt nghiệp rồi! Rất mong nếu hôm đó cậu rảnh và tiện đường thì ghé Trung tâm Hội nghị Quốc gia chụp cùng mình vài tấm ảnh kỷ niệm nhé.",
-      section01HeadingHtml: "Gửi bạn thân<br /><em>Yến Nhi</em>",
+      section01HeadingHtml: "Gửi bạn<br /><em>Yến Nhi</em>",
       pullQuote: "Có những tình bạn từ cấp 3 vẫn luôn đáng quý — rất vui nếu hôm đó có Nhi ghé qua chung vui cùng mình!",
       letterTitle: "Gửi Nguyễn Thị Yến Nhi,",
       letterParagraphs: [
