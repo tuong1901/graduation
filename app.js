@@ -1019,13 +1019,13 @@
 
     $("rsvpForm").addEventListener("submit", async (e) => {
       e.preventDefault();
-      const name = $("guestName").value.trim();
-      const contact = $("guestContact").value.trim();
+      const name = $("guestName")?.value?.trim() || "";
+      const contact = $("guestContact")?.value?.trim() || "";
       const checkedRadio = document.querySelector('input[name="attendance"]:checked');
       const attendance = checkedRadio?.value || "join";
       const checkedLabelText = checkedRadio?.closest(".radio-card")?.querySelector("strong")?.textContent?.trim();
-      const guests = $("guestCount").value;
-      const wish = $("guestWish").value.trim();
+      const guests = $("guestCount")?.value || "Đi một mình";
+      const wish = $("guestWish")?.value?.trim() || "";
 
       if (!name) return;
 
