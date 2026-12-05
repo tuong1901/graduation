@@ -793,6 +793,13 @@ body {
 }
 
 /* Coordinate Route Finder */
+.route-toggle-btn {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
 .route-workspace {
   display: grid;
   grid-template-columns: 0.92fr 1.08fr;

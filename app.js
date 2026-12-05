@@ -838,7 +838,39 @@
     );
   }
 
+  function setupRouteCollapse() {
+    const toggleBtn = $("toggleRouteSectionBtn");
+    const panel = $("routeWorkspacePanel");
+    if (!toggleBtn || !panel) return;
+
+    const setExpanded = (expanded) => {
+      panel.classList.toggle("hidden", !expanded);
+      toggleBtn.setAttribute("aria-expanded", expanded ? "true" : "false");
+      toggleBtn.textContent = expanded ? "Thu gọn bản đồ ▴" : "Mở bản đồ & chỉ đường ▾";
+      if (expanded && state.map) {
+        setTimeout(() => {
+          state.map.invalidateSize();
+          if (state.origin) {
+            const v = baseConfig.venue;
+            const bounds = L.latLngBounds([v.lat, v.lng], [state.origin.lat, state.origin.lng]);
+            state.map.fitBounds(bounds, { padding: [45, 45], maxZoom: 14 });
+          }
+        }, 60);
+      }
+    };
+
+    toggleBtn.addEventListener("click", () => {
+      const isCurrentlyHidden = panel.classList.contains("hidden");
+      setExpanded(isCurrentlyHidden);
+    });
+
+    document.querySelectorAll('a[href="#toa-do"]').forEach((link) => {
+      link.addEventListener("click", () => setExpanded(true));
+    });
+  }
+
   function setupLocationControls() {
+    setupRouteCollapse();
     $("heroLocateBtn").addEventListener("click", () => requestBrowserLocation(true));
     $("detectGpsBtn").addEventListener("click", () => requestBrowserLocation(false));
 

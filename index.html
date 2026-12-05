@@ -22,7 +22,7 @@
   <!-- Leaflet Map CSS -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
 
-  <link rel="stylesheet" href="./styles.css?v=20261205-9" />
+  <link rel="stylesheet" href="./styles.css?v=20261205-10" />
 </head>
 
 <body class="gate-locked">
@@ -338,10 +338,19 @@
               Trang web sử dụng tọa độ địa lý để đo khoảng cách đường bộ thực tế, tính thời gian di chuyển dự kiến và
               gợi ý giờ xuất phát phù hợp nhất từ đúng vị trí bạn đang đứng.
             </p>
+            <button
+              type="button"
+              class="btn-outline-sm route-toggle-btn"
+              id="toggleRouteSectionBtn"
+              aria-expanded="false"
+              aria-controls="routeWorkspacePanel"
+            >
+              Mở bản đồ &amp; chỉ đường ▾
+            </button>
           </div>
         </div>
 
-        <div class="route-workspace">
+        <div class="route-workspace hidden" id="routeWorkspacePanel">
           <!-- Left Control & Readout Column -->
           <div class="route-controls">
             <div class="control-block">
@@ -557,8 +566,8 @@
 
   <!-- Leaflet JS & App Scripts -->
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script src="./config.js?v=20261205-7"></script>
-  <script src="./app.js?v=20261205-8"></script>
+  <script src="./config.js?v=20261205-10"></script>
+  <script src="./app.js?v=20261205-10"></script>
 </body>
 
 </html>
