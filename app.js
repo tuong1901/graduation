@@ -366,6 +366,12 @@
     // Pre-fill RSVP name when matched to a specific friend or dedicated guest page
     const prefillName = customGuestName || (page && page.guestName ? page.guestName.trim() : "");
     const guestNameInput = $("guestName");
+    if (guestNameInput && !guestNameInput.dataset.selectOnFocusBound) {
+      guestNameInput.dataset.selectOnFocusBound = "1";
+      guestNameInput.addEventListener("focus", () => {
+        setTimeout(() => guestNameInput.select(), 0);
+      });
+    }
     if (prefillName && guestNameInput) {
       guestNameInput.placeholder = `VD: ${prefillName}`;
       if (!guestNameInput.value.trim()) {
