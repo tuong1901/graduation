@@ -276,10 +276,10 @@ window.GRADUATION_CONFIG = {
 
     trang: {
       id: "trang",
-      label: "Trang mời #4 — Bạn cấp 3 Hoàng Thị Trang",
+      label: "Trang mời #4 — Hoàng Thị Trang",
       guestName: "Hoàng Thị Trang",
       photoUrl: "./portrait-chibi.jpg?v=4",
-      eyebrow: "Thiệp mời bạn cấp 3 · Lễ Tốt Nghiệp 2026",
+      eyebrow: "Thiệp mời đặc biệt · Lễ Tốt Nghiệp 2026",
       coordBadge: "GỬI HOÀNG THỊ TRANG",
       heroNote: "Trang ơi, 13/12 này mình tốt nghiệp rồi! Rất vui nếu trưa Chủ Nhật cậu rảnh và tiện đường ghé Trung tâm Hội nghị Quốc gia chụp cùng mình vài tấm ảnh kỷ niệm nhé.",
       section01HeadingHtml: "Gửi bạn<br /><em>Hoàng Thị Trang</em>",
@@ -317,17 +317,17 @@ window.GRADUATION_CONFIG = {
 
     yennhi: {
       id: "yennhi",
-      label: "Trang mời #5 — Bạn thân cấp 3 Nguyễn Thị Yến Nhi",
+      label: "Trang mời #5 — Nguyễn Thị Yến Nhi",
       guestName: "Nguyễn Thị Yến Nhi",
       photoUrl: "./portrait-chibi.jpg?v=4",
-      eyebrow: "Thiệp mời bạn cấp 3 · Lễ Tốt Nghiệp 2026",
+      eyebrow: "Thiệp mời đặc biệt · Lễ Tốt Nghiệp 2026",
       coordBadge: "GỬI NGUYỄN THỊ YẾN NHI",
       heroNote: "Nhi ơi, 13/12 này mình tốt nghiệp rồi! Rất mong nếu hôm đó cậu rảnh và tiện đường thì ghé Trung tâm Hội nghị Quốc gia chụp cùng mình vài tấm ảnh kỷ niệm nhé.",
       section01HeadingHtml: "Gửi bạn<br /><em>Yến Nhi</em>",
-      pullQuote: "Có những tình bạn từ cấp 3 vẫn luôn đáng quý — rất vui nếu hôm đó có Nhi ghé qua chung vui cùng mình!",
+      pullQuote: "Có những tình bạn đi qua nhiều năm vẫn luôn đáng quý — rất vui nếu hôm đó có Nhi ghé qua chung vui cùng mình!",
       letterTitle: "Gửi Nguyễn Thị Yến Nhi,",
       letterParagraphs: [
-        "Chủ Nhật 13/12/2026 mình làm Lễ Tốt Nghiệp ở Trung tâm Hội nghị Quốc gia. Với một người bạn từ hồi cấp 3 tới giờ, sẽ rất vui nếu hôm đó Nhi rảnh và tiện đường ghé qua chơi, chụp cùng mình vài tấm ảnh kỷ niệm nhé!",
+        "Chủ Nhật 13/12/2026 mình làm Lễ Tốt Nghiệp ở Trung tâm Hội nghị Quốc gia. Với một người bạn đã quen biết nhiều năm, sẽ rất vui nếu hôm đó Nhi rảnh và tiện đường ghé qua chơi, chụp cùng mình vài tấm ảnh kỷ niệm nhé!",
         "Cậu có thể ghé ngoài sảnh chính vào một trong hai khung giờ thoải mái nhất là 12:00 (đầu giờ) hoặc 16:30 (lúc tan lễ), không phải chờ lâu trong hội trường đâu. Tới nơi cứ nhắn mình ra đón ngay nha."
       ],
       noteBox1Label: "GỢI Ý NHỎ",
