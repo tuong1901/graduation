@@ -22,7 +22,7 @@
   <!-- Leaflet Map CSS -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
 
-  <link rel="stylesheet" href="./styles.css?v=20261205-10" />
+  <link rel="stylesheet" href="./styles.css?v=20261205-14" />
 </head>
 
 <body class="gate-locked">
@@ -314,14 +314,25 @@
               cùng mình, khung giờ đẹp nhất là <strong>12:00 – 13:30</strong> hoặc sau nghi thức tung mũ lúc
               <strong>16:40</strong>.
             </p>
-            <a id="officialPortalLink" href="https://s360.cmcu.edu.vn/graduation/d4a3c184-9f80-463d-b487-5a53cf57c044"
-              target="_blank" rel="noopener noreferrer" class="text-link">
-              Xem thông báo gốc trên S360 CMC ↗
-            </a>
+            <div class="section-aside-actions">
+              <button
+                type="button"
+                class="btn-outline-sm route-toggle-btn"
+                id="toggleScheduleBtn"
+                aria-expanded="false"
+                aria-controls="timelineList"
+              >
+                Xem lịch trình chi tiết ▾
+              </button>
+              <a id="officialPortalLink" href="https://s360.cmcu.edu.vn/graduation/d4a3c184-9f80-463d-b487-5a53cf57c044"
+                target="_blank" rel="noopener noreferrer" class="text-link">
+                Xem thông báo gốc trên S360 CMC ↗
+              </a>
+            </div>
           </div>
         </div>
 
-        <ol class="timeline-list" id="timelineList"></ol>
+        <ol class="timeline-list hidden" id="timelineList"></ol>
       </div>
     </section>
 
@@ -566,8 +577,8 @@
 
   <!-- Leaflet JS & App Scripts -->
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script src="./config.js?v=20261205-13"></script>
-  <script src="./app.js?v=20261205-10"></script>
+  <script src="./config.js?v=20261205-14"></script>
+  <script src="./app.js?v=20261205-14"></script>
 </body>
 
 </html>

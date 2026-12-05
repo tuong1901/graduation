@@ -838,16 +838,48 @@
     );
   }
 
-  function setupRouteCollapse() {
-    const toggleBtn = $("toggleRouteSectionBtn");
-    const panel = $("routeWorkspacePanel");
+  function setupCollapsibleSection({ btnId, panelId, closedLabel, openLabel, navHref, onExpand }) {
+    const toggleBtn = $(btnId);
+    const panel = $(panelId);
     if (!toggleBtn || !panel) return;
 
     const setExpanded = (expanded) => {
       panel.classList.toggle("hidden", !expanded);
       toggleBtn.setAttribute("aria-expanded", expanded ? "true" : "false");
-      toggleBtn.textContent = expanded ? "Thu gọn bản đồ ▴" : "Mở bản đồ & chỉ đường ▾";
-      if (expanded && state.map) {
+      toggleBtn.textContent = expanded ? openLabel : closedLabel;
+      if (expanded && typeof onExpand === "function") {
+        onExpand();
+      }
+    };
+
+    toggleBtn.addEventListener("click", () => {
+      setExpanded(panel.classList.contains("hidden"));
+    });
+
+    if (navHref) {
+      document.querySelectorAll(`a[href="${navHref}"]`).forEach((link) => {
+        link.addEventListener("click", () => setExpanded(true));
+      });
+    }
+  }
+
+  function setupSectionToggles() {
+    setupCollapsibleSection({
+      btnId: "toggleScheduleBtn",
+      panelId: "timelineList",
+      closedLabel: "Xem lịch trình chi tiết ▾",
+      openLabel: "Thu gọn lịch trình ▴",
+      navHref: "#lich-trinh"
+    });
+
+    setupCollapsibleSection({
+      btnId: "toggleRouteSectionBtn",
+      panelId: "routeWorkspacePanel",
+      closedLabel: "Mở bản đồ & chỉ đường ▾",
+      openLabel: "Thu gọn bản đồ ▴",
+      navHref: "#toa-do",
+      onExpand: () => {
+        if (!state.map) return;
         setTimeout(() => {
           state.map.invalidateSize();
           if (state.origin) {
@@ -857,20 +889,11 @@
           }
         }, 60);
       }
-    };
-
-    toggleBtn.addEventListener("click", () => {
-      const isCurrentlyHidden = panel.classList.contains("hidden");
-      setExpanded(isCurrentlyHidden);
-    });
-
-    document.querySelectorAll('a[href="#toa-do"]').forEach((link) => {
-      link.addEventListener("click", () => setExpanded(true));
     });
   }
 
   function setupLocationControls() {
-    setupRouteCollapse();
+    setupSectionToggles();
     $("heroLocateBtn").addEventListener("click", () => requestBrowserLocation(true));
     $("detectGpsBtn").addEventListener("click", () => requestBrowserLocation(false));
 
