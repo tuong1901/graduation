@@ -284,25 +284,25 @@ window.GRADUATION_CONFIG = {
       letterTitle: "Gửi Hoàng Thị Trang,",
       letterParagraphs: [
         "Trưa Chủ Nhật 13/12/2026 mình làm Lễ Tốt Nghiệp ở Trung tâm Hội nghị Quốc gia. Lâu rồi mới có dịp đặc biệt như vậy, rất mong nếu hôm đó Trang rảnh và tiện đường thì ghé qua chơi, chụp cùng mình vài tấm ảnh kỷ niệm nhé!",
-        "Mình hẹn nhau ngoài sảnh chính tầm 12:00 – 13:30 cho thoải mái, đỡ phải chờ lâu trong hội trường. Tới cổng cứ nhắn mình ra đón liền nha."
+        "Mình hẹn nhau ngoài sảnh chính vào một trong hai khung giờ thoải mái nhất là 12:00 (đầu giờ) hoặc 16:30 (lúc tan lễ) cho tiện lịch của cậu nhé. Tới cổng cứ nhắn mình ra đón liền nha."
       ],
       noteBox1Label: "GỢI Ý NHỎ",
       noteBox1Text: "Không cần quà cáp gì đâu nhé, cứ mặc đồ thoải mái tự nhiên lên hình cùng mình là vui rồi!",
       noteBox2Label: "ĐIỂM HẸN",
       noteBox2Text: "Sảnh Phòng Khánh tiết — Trung tâm Hội nghị Quốc gia (57 Đại lộ Thăng Long). Tới cổng nhắn mình ra đón.",
-      scheduleIntro: "Khung giờ thoải mái nhất để gặp nhau và chụp ảnh là <strong>12:00 – 13:30</strong> ngoài sảnh chính (hoặc <strong>16:40</strong> lúc tan lễ nếu chiều tiện hơn nhé).",
+      scheduleIntro: "Cậu có thể chọn ghé ngoài sảnh chính vào 1 trong 2 khung giờ là <strong>12:00</strong> (chụp ảnh đầu giờ) hoặc <strong>16:30</strong> (lúc kết lễ tung mũ) nhé!",
       rsvpHeadingHtml: "Hẹn gặp Trang<br /><em>ngày 13/12 nhé</em>",
       rsvpIntro: "Trang nhắn giúp mình một tiếng ở dưới để hôm đó mình biết giờ ra sảnh đón cậu nhé!",
       rsvpOptions: [
         {
           value: "photo",
-          title: "12:00 – 13:30 mình ghé qua chụp ảnh & chúc mừng nhé!",
-          sub: "Qua gặp mặt hàn huyên một lúc ngoài sảnh"
+          title: "12:00 mình ghé qua chụp ảnh & chúc mừng nhé!",
+          sub: "Qua gặp mặt hàn huyên một lúc ngoài sảnh đầu giờ"
         },
         {
           value: "join",
-          title: "Mình linh động ghé ngoài sảnh (đầu giờ hoặc 16:40)",
-          sub: "Chủ Nhật rảnh sẽ tạt qua chung vui cùng bạn"
+          title: "16:30 mình ghé ngoài sảnh chúc mừng & chụp ảnh lúc kết lễ nhé!",
+          sub: "Qua chung vui lúc tan lễ tung mũ"
         },
         {
           value: "remote",
@@ -323,25 +323,25 @@ window.GRADUATION_CONFIG = {
       letterTitle: "Gửi Nguyễn Thị Yến Nhi,",
       letterParagraphs: [
         "Chủ Nhật 13/12/2026 mình làm Lễ Tốt Nghiệp ở Trung tâm Hội nghị Quốc gia. Với một người bạn từ hồi cấp 3 tới giờ, sẽ rất vui nếu hôm đó Nhi rảnh và tiện đường ghé qua chơi, chụp cùng mình vài tấm ảnh kỷ niệm nhé!",
-        "Cậu ghé ngoài sảnh chính tầm 12:00 – 13:30 là vừa đẹp và thoải mái nhất, không phải chờ lâu trong hội trường đâu. Tới nơi cứ nhắn mình ra đón ngay nha."
+        "Cậu có thể ghé ngoài sảnh chính vào một trong hai khung giờ thoải mái nhất là 12:00 (đầu giờ) hoặc 16:30 (lúc tan lễ), không phải chờ lâu trong hội trường đâu. Tới nơi cứ nhắn mình ra đón ngay nha."
       ],
       noteBox1Label: "GỢI Ý NHỎ",
       noteBox1Text: "Không cần quà cáp cầu kỳ đâu nhé — có Nhi ghé qua chụp cùng tấm ảnh kỷ niệm là vui nhất rồi!",
       noteBox2Label: "ĐIỂM HẸN",
       noteBox2Text: "Sảnh Phòng Khánh tiết — Trung tâm Hội nghị Quốc gia (57 Đại lộ Thăng Long). Tới nơi nhắn mình ra đón liền.",
-      scheduleIntro: "Khung giờ thoải mái nhất để gặp nhau và chụp ảnh là <strong>12:00 – 13:30</strong> ngoài sảnh chính (hoặc <strong>16:40</strong> lúc tan lễ nếu chiều tiện hơn nhé).",
+      scheduleIntro: "Cậu có thể chọn ghé ngoài sảnh chính vào 1 trong 2 khung giờ là <strong>12:00</strong> (chụp ảnh đầu giờ) hoặc <strong>16:30</strong> (lúc kết lễ tung mũ) nhé!",
       rsvpHeadingHtml: "Hẹn gặp Nhi<br /><em>ngày 13/12 nhé</em>",
       rsvpIntro: "Nhi báo giúp mình ở dưới để hôm đó mình chủ động căn giờ ra sảnh đón cậu nhé!",
       rsvpOptions: [
         {
           value: "photo",
-          title: "12:00 – 13:30 mình ghé qua chụp ảnh & chúc mừng nhé!",
-          sub: "Qua gặp mặt nói chuyện một lúc ngoài sảnh"
+          title: "12:00 mình ghé qua chụp ảnh & chúc mừng nhé!",
+          sub: "Qua gặp mặt nói chuyện một lúc ngoài sảnh đầu giờ"
         },
         {
           value: "join",
-          title: "Mình linh động ghé ngoài sảnh (đầu giờ hoặc 16:40)",
-          sub: "Chủ Nhật rảnh sẽ ghé chúc mừng tốt nghiệp"
+          title: "16:30 mình ghé ngoài sảnh chúc mừng & chụp ảnh lúc kết lễ nhé!",
+          sub: "Qua chung vui lúc tan lễ tung mũ"
         },
         {
           value: "remote",
