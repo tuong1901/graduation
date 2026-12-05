@@ -281,19 +281,19 @@ window.GRADUATION_CONFIG = {
       photoUrl: "./portrait-chibi.jpg?v=4",
       eyebrow: "Thiệp mời đặc biệt · Lễ Tốt Nghiệp 2026",
       coordBadge: "GỬI HOÀNG THỊ TRANG",
-      heroNote: "Trang ơi, 13/12 này mình tốt nghiệp rồi! Rất vui nếu trưa Chủ Nhật cậu rảnh và tiện đường ghé Trung tâm Hội nghị Quốc gia chụp cùng mình vài tấm ảnh kỷ niệm nhé.",
+      heroNote: "Trang ơi, 13/12 này mình tốt nghiệp rồi! Rất vui nếu trưa hoặc chiều tối Chủ Nhật cậu rảnh và tiện đường ghé Trung tâm Hội nghị Quốc gia chụp cùng mình vài tấm ảnh kỷ niệm nhé.",
       section01HeadingHtml: "Gửi bạn<br /><em>Hoàng Thị Trang</em>",
       pullQuote: "Hôm đó rảnh và tiện đường thì ghé qua chung vui với mình một lúc nhé!",
       letterTitle: "Gửi Hoàng Thị Trang,",
       letterParagraphs: [
-        "Trưa Chủ Nhật 13/12/2026 mình làm Lễ Tốt Nghiệp ở Trung tâm Hội nghị Quốc gia. Lâu rồi mới có dịp đặc biệt như vậy, rất mong nếu hôm đó Trang rảnh và tiện đường thì ghé qua chơi, chụp cùng mình vài tấm ảnh kỷ niệm nhé!",
-        "Mình hẹn nhau ngoài sảnh chính vào một trong hai khung giờ thoải mái nhất là 12:00 (đầu giờ) hoặc 16:30 (lúc tan lễ) cho tiện lịch của cậu nhé. Tới cổng cứ nhắn mình ra đón liền nha."
+        "Chủ Nhật 13/12/2026 mình làm Lễ Tốt Nghiệp ở Trung tâm Hội nghị Quốc gia. Lâu rồi mới có dịp đặc biệt như vậy, rất mong nếu hôm đó Trang rảnh và tiện đường thì ghé qua chơi, chụp cùng mình vài tấm ảnh kỷ niệm nhé!",
+        "Mình hẹn nhau ngoài sảnh chính vào một trong hai khung giờ thoải mái nhất là 12:00 trưa (đầu giờ) hoặc 16:30 chiều tối (lúc tan lễ) cho tiện lịch của cậu nhé. Tới cổng cứ nhắn mình ra đón liền nha."
       ],
       noteBox1Label: "GỢI Ý NHỎ",
       noteBox1Text: "Không cần quà cáp gì đâu nhé, cứ mặc đồ thoải mái tự nhiên lên hình cùng mình là vui rồi!",
       noteBox2Label: "ĐIỂM HẸN",
       noteBox2Text: "Sảnh Phòng Khánh tiết — Trung tâm Hội nghị Quốc gia (57 Đại lộ Thăng Long). Tới cổng nhắn mình ra đón.",
-      scheduleIntro: "Cậu có thể chọn ghé ngoài sảnh chính vào 1 trong 2 khung giờ là <strong>12:00</strong> (chụp ảnh đầu giờ) hoặc <strong>16:30</strong> (lúc kết lễ tung mũ) nhé!",
+      scheduleIntro: "Cậu có thể chọn ghé ngoài sảnh chính vào 1 trong 2 khung giờ là <strong>12:00 trưa</strong> (chụp ảnh đầu giờ) hoặc <strong>16:30 chiều tối</strong> (lúc kết lễ tung mũ) nhé!",
       rsvpHeadingHtml: "Hẹn gặp Trang<br /><em>ngày 13/12 nhé</em>",
       rsvpIntro: "Trang nhắn giúp mình một tiếng ở dưới để hôm đó mình biết giờ ra sảnh đón cậu nhé!",
       rsvpOptions: [
@@ -328,13 +328,13 @@ window.GRADUATION_CONFIG = {
       letterTitle: "Gửi Nguyễn Thị Yến Nhi,",
       letterParagraphs: [
         "Chủ Nhật 13/12/2026 mình làm Lễ Tốt Nghiệp ở Trung tâm Hội nghị Quốc gia. Với một người bạn đã quen biết nhiều năm, sẽ rất vui nếu hôm đó Nhi rảnh và tiện đường ghé qua chơi, chụp cùng mình vài tấm ảnh kỷ niệm nhé!",
-        "Cậu có thể ghé ngoài sảnh chính vào một trong hai khung giờ thoải mái nhất là 12:00 (đầu giờ) hoặc 16:30 (lúc tan lễ), không phải chờ lâu trong hội trường đâu. Tới nơi cứ nhắn mình ra đón ngay nha."
+        "Cậu có thể ghé ngoài sảnh chính vào một trong hai khung giờ thoải mái nhất là 12:00 trưa (đầu giờ) hoặc 16:30 chiều tối (lúc tan lễ), không phải chờ lâu trong hội trường đâu. Tới nơi cứ nhắn mình ra đón ngay nha."
       ],
       noteBox1Label: "GỢI Ý NHỎ",
       noteBox1Text: "Không cần quà cáp cầu kỳ đâu nhé — có Nhi ghé qua chụp cùng tấm ảnh kỷ niệm là vui nhất rồi!",
       noteBox2Label: "ĐIỂM HẸN",
       noteBox2Text: "Sảnh Phòng Khánh tiết — Trung tâm Hội nghị Quốc gia (57 Đại lộ Thăng Long). Tới nơi nhắn mình ra đón liền.",
-      scheduleIntro: "Cậu có thể chọn ghé ngoài sảnh chính vào 1 trong 2 khung giờ là <strong>12:00</strong> (chụp ảnh đầu giờ) hoặc <strong>16:30</strong> (lúc kết lễ tung mũ) nhé!",
+      scheduleIntro: "Cậu có thể chọn ghé ngoài sảnh chính vào 1 trong 2 khung giờ là <strong>12:00 trưa</strong> (chụp ảnh đầu giờ) hoặc <strong>16:30 chiều tối</strong> (lúc kết lễ tung mũ) nhé!",
       rsvpHeadingHtml: "Hẹn gặp Nhi<br /><em>ngày 13/12 nhé</em>",
       rsvpIntro: "Nhi báo giúp mình ở dưới để hôm đó mình chủ động căn giờ ra sảnh đón cậu nhé!",
       rsvpOptions: [
