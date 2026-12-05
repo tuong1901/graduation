@@ -276,6 +276,7 @@ window.GRADUATION_CONFIG = {
     trang: {
       id: "trang",
       label: "Trang mời #4 — Bạn cấp 3 Hoàng Thị Trang",
+      photoUrl: "./portrait-chibi.jpg?v=4",
       eyebrow: "Thiệp mời bạn cấp 3 · Lễ Tốt Nghiệp 2026",
       coordBadge: "GỬI HOÀNG THỊ TRANG",
       heroNote: "Trang ơi, 13/12 này mình tốt nghiệp rồi! Rất vui nếu trưa Chủ Nhật cậu rảnh và tiện đường ghé Trung tâm Hội nghị Quốc gia chụp cùng mình vài tấm ảnh kỷ niệm nhé.",
@@ -315,6 +316,7 @@ window.GRADUATION_CONFIG = {
     yennhi: {
       id: "yennhi",
       label: "Trang mời #5 — Bạn thân cấp 3 Nguyễn Thị Yến Nhi",
+      photoUrl: "./portrait-chibi.jpg?v=4",
       eyebrow: "Thiệp mời bạn cấp 3 · Lễ Tốt Nghiệp 2026",
       coordBadge: "GỬI NGUYỄN THỊ YẾN NHI",
       heroNote: "Nhi ơi, 13/12 này mình tốt nghiệp rồi! Rất mong nếu hôm đó cậu rảnh và tiện đường thì ghé Trung tâm Hội nghị Quốc gia chụp cùng mình vài tấm ảnh kỷ niệm nhé.",

@@ -369,9 +369,10 @@
       guestNameInput.value = customGuestName;
     }
 
-    // Portrait toggle (guest custom photo overrides default graduate portrait)
+    // Portrait toggle (guest custom photo > page custom photo > default graduate portrait)
     const activePortrait =
       (guest && guest.photoUrl && guest.photoUrl.trim()) ||
+      (page && page.photoUrl && page.photoUrl.trim()) ||
       (g.portraitUrl && g.portraitUrl.trim()) ||
       (baseConfig.graduate.portraitUrl && baseConfig.graduate.portraitUrl.trim()) ||
       "";
