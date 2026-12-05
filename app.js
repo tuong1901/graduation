@@ -363,10 +363,14 @@
         .join("");
     }
 
-    // Pre-fill RSVP name when matched to a specific friend
+    // Pre-fill RSVP name when matched to a specific friend or dedicated guest page
+    const prefillName = customGuestName || (page && page.guestName ? page.guestName.trim() : "");
     const guestNameInput = $("guestName");
-    if (customGuestName && guestNameInput && !guestNameInput.value.trim()) {
-      guestNameInput.value = customGuestName;
+    if (prefillName && guestNameInput) {
+      guestNameInput.placeholder = `VD: ${prefillName}`;
+      if (!guestNameInput.value.trim()) {
+        guestNameInput.value = prefillName;
+      }
     }
 
     // Portrait toggle (guest custom photo > page custom photo > default graduate portrait)
