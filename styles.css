@@ -809,7 +809,36 @@ body {
   margin-top: 12px;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
+  background-color: var(--accent-cmc);
+  color: #FFFFFF;
+  border: 1px solid var(--accent-cmc);
+  padding: 10px 18px;
+  font-size: 0.86rem;
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+  box-shadow: 0 4px 14px rgba(19, 41, 75, 0.16);
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.route-toggle-btn:hover {
+  background-color: #1B3B6B;
+  border-color: #1B3B6B;
+  color: #FFFFFF;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(19, 41, 75, 0.22);
+}
+
+.route-toggle-btn[aria-expanded="true"] {
+  background-color: var(--bg-card);
+  color: var(--accent-cmc);
+  border-color: var(--accent-bronze);
+  box-shadow: 0 2px 8px rgba(140, 109, 70, 0.12);
+}
+
+.route-toggle-btn[aria-expanded="true"]:hover {
+  background-color: var(--accent-bronze-soft);
+  color: var(--ink-primary);
 }
 
 .route-workspace {
