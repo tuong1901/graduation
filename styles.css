@@ -694,7 +694,7 @@ body {
 
 .letter-info-pills {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 16px;
   margin-top: 28px;
   padding-top: 22px;

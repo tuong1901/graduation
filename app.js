@@ -322,14 +322,12 @@
     }
     $("letterPullQuote").textContent = `“${activePullQuote}”`;
     $("letterTitle").textContent = activeLetterTitle;
-    if ($("noteBox1Label") && page.noteBox1Label) {
-      $("noteBox1Label").textContent = page.noteBox1Label;
-    }
-    $("dressCodeText").textContent = page.noteBox1Text || ev.dressCode;
     if ($("noteBox2Label") && page.noteBox2Label) {
       $("noteBox2Label").textContent = page.noteBox2Label;
     }
-    $("seatingNoteText").textContent = page.noteBox2Text || ev.seatingNote;
+    if ($("seatingNoteText")) {
+      $("seatingNoteText").textContent = page.noteBox2Text || ev.seatingNote;
+    }
     if ($("scheduleIntroText") && page.scheduleIntro) {
       $("scheduleIntroText").innerHTML = page.scheduleIntro;
     }
