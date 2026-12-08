@@ -435,19 +435,18 @@ window.GRADUATION_CONFIG = {
       label: "Trang mời #8 — Em gái Hoàng Như Ý",
       guestName: "Hoàng Như Ý",
       eyebrow: "Thiệp mời gia đình · Lễ Tốt Nghiệp 2026",
-      coordBadge: "GỬI EM GÁI HOÀNG NHƯ Ý",
-      heroNote: "Ý ơi, 13/12 này anh tốt nghiệp rồi! Hôm đó Ý rảnh thì qua Trung tâm Hội nghị Quốc gia chung vui và chụp cùng anh vài tấm ảnh kỷ niệm nhé.",
-      section01HeadingHtml: "Gửi em gái<br /><em>Hoàng Như Ý</em>",
-      pullQuote: "Ngày tốt nghiệp có em gái qua chung vui và chụp ảnh cùng thì còn gì tuyệt hơn!",
+      coordBadge: "GỬI CON LỢN NHỰA HOÀNG NHƯ Ý",
+      heroNote: "13/12 này anh tốt nghiệp rồi! Hôm đó Ý rảnh thì qua Trung tâm Hội nghị Quốc gia chơi.",
+      section01HeadingHtml: "Gửi em<br /><em>Hoàng Như Ý</em>",
+      pullQuote: "Ngày tốt nghiệp có mi qua chung vui và chụp ảnh cùng thì còn gì tuyệt hơn!",
       letterTitle: "Gửi em gái Hoàng Như Ý,",
       letterParagraphs: [
-        "Chủ Nhật 13/12/2026 anh làm Lễ Tốt Nghiệp ở Trung tâm Hội nghị Quốc gia. Chặng đường đại học sắp khép lại rồi, hôm đó Ý sắp xếp qua chung vui và chụp cùng anh vài tấm ảnh kỷ niệm nhé!",
-        "Ý có thể ghé ngoài sảnh chính vào khung giờ 12:00 trưa (đầu giờ) hoặc 16:30 chiều tối (lúc tan lễ tung mũ), tới cổng cứ gọi hoặc nhắn anh ra đón ngay."
+        "Chủ Nhật 13/12/2026 Ông anh làm Lễ Tốt Nghiệp ở Trung tâm Hội nghị Quốc gia. Chặng đường đại học sắp khép lại rồi, hôm đó Ý sắp xếp qua chơi với khầy và làm vài tấm ảnh kỷ niệm nhé!",
       ],
       noteBox2Label: "ĐIỂM HẸN",
       noteBox2Text: "Sảnh Phòng Khánh tiết — Trung tâm Hội nghị Quốc gia (57 Đại lộ Thăng Long). Tới cổng nhắn hoặc gọi anh ra đón liền.",
-      scheduleIntro: "Ý có thể ghé ngoài sảnh chính vào 1 trong 2 khung giờ là <strong>12:00 trưa</strong> (chụp ảnh đầu giờ) hoặc <strong>16:30 chiều tối</strong> (lúc kết lễ tung mũ) nhé!",
-      rsvpHeadingHtml: "Hẹn gặp Ý<br /><em>ngày 13/12 nhé</em>",
+      scheduleIntro: "Con chiên sẽ được vinh dự vào xem khầy nhận bằng, quá tuyệt vời",
+      rsvpHeadingHtml: "Hẹn gặp em<br /><em>ngày 13/12 nhé</em>",
       rsvpIntro: "Ý chọn giúp anh ở dưới để hôm đó anh biết giờ ra sảnh đón nhé!",
       rsvpOptions: [
         {
@@ -464,6 +463,44 @@ window.GRADUATION_CONFIG = {
           value: "remote",
           title: "Hôm đó em bận mất rồi, chúc mừng anh từ xa nha!",
           sub: "Chúc anh tốt nghiệp thật rực rỡ"
+        }
+      ]
+    },
+
+    bome: {
+      id: "bome",
+      label: "Trang mời #9 — Bố Mẹ (Hoàng Văn Sơn & Trương Thị Lợi)",
+      guestName: "Bố Hoàng Văn Sơn & Mẹ Trương Thị Lợi",
+      eyebrow: "Thư mời gia đình · Lễ Tốt Nghiệp 2026",
+      coordBadge: "KÍNH MỜI BỐ MẸ",
+      heroNote: "Bố Sơn, Mẹ Lợi ơi — Chủ Nhật ngày 13/12 này con chính thức tốt nghiệp đại học rồi! Con kính mời Bố Mẹ tới Trung tâm Hội nghị Quốc gia chứng kiến ngày vui và chụp ảnh kỷ niệm cùng con nhé.",
+      section01HeadingHtml: "Kính gửi<br /><em>Bố Sơn &amp; Mẹ Lợi</em>",
+      pullQuote: "Chặng đường đại học khép lại — niềm hạnh phúc lớn nhất của con là có Bố Mẹ ở đó chứng kiến khoảnh khắc con trưởng thành.",
+      letterTitle: "Kính gửi Bố Hoàng Văn Sơn và Mẹ Trương Thị Lợi,",
+      letterParagraphs: [
+        "Chủ Nhật ngày 13/12/2026 tới đây, con chính thức tham dự Lễ Tốt Nghiệp tại Trung tâm Hội nghị Quốc gia. Cảm ơn Bố Mẹ đã luôn tin tưởng, đồng hành và vất vả lo cho con suốt chặng đường học tập vừa qua.",
+        "Con kính mời Bố Mẹ thu xếp thời gian tới dự lễ cùng con (bắt đầu đón tiếp từ 12:00 trưa, khu ghế dành riêng cho Gia đình & Người thân trong Phòng Khánh tiết). Tới cổng Bố Mẹ cứ gọi để con chạy ra đón ngay nhé!"
+      ],
+      noteBox2Label: "KHU VỰC ĐÓN & CHỖ NGỒI",
+      noteBox2Text: "Sảnh Phòng Khánh tiết — Trung tâm Hội nghị Quốc gia (57 Đại lộ Thăng Long) · Khu ghế Người thân: dãy NT-1, NT-2, NT-3.",
+      scheduleIntro: "Chương trình đón tiếp bắt đầu từ <strong>12:00 trưa</strong> (chụp ảnh gia đình trước giờ vào hội trường), ổn định chỗ ngồi lúc <strong>13:30</strong> và nghi lễ tung mũ kết thúc lúc <strong>17:00</strong> ạ.",
+      rsvpHeadingHtml: "Con chờ đón<br /><em>Bố Mẹ ngày 13/12</em>",
+      rsvpIntro: "Bố Mẹ xác nhận giúp con ở dưới để con chuẩn bị đón tiếp và giữ chỗ ngồi cho Bố Mẹ nhé!",
+      rsvpOptions: [
+        {
+          value: "join",
+          title: "Bố Mẹ sẽ tới dự lễ & chụp ảnh cùng con!",
+          sub: "Có mặt từ đầu giờ để chung vui cùng con"
+        },
+        {
+          value: "photo",
+          title: "Bố Mẹ ghé khung 12:00 trưa hoặc 16:30 chiều tối để chụp ảnh cùng con",
+          sub: "Sắp xếp thời gian ghé chung vui cùng gia đình"
+        },
+        {
+          value: "remote",
+          title: "Bố Mẹ bận việc nên chúc mừng con từ xa nhé!",
+          sub: "Cả nhà luôn ủng hộ và tự hào về con"
         }
       ]
     }
