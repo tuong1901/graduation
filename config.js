@@ -510,14 +510,14 @@ window.GRADUATION_CONFIG = {
       label: "Trang mời #10 — Lê Tuấn Linh",
       guestName: "Lê Tuấn Linh",
       eyebrow: "Thiệp mời bạn đại học · Lễ Tốt Nghiệp 2026",
-      coordBadge: "GỬI LÊ VĂNG LINH",
-      heroNote: "13/12 này mình tốt nghiệp rồi đấy! Cùng chung mái trường CMC, hôm đó rảnh thì qua Trung tâm Hội nghị Quốc gia chung vui và chụp cùng thằng bạn vài tấm ảnh kỷ niệm nhé.",
+      coordBadge: "GỬI LÊ VĂN LINH",
+      heroNote: "13/12 này tao tốt nghiệp rồi đấy! Cùng chung mái trường CMC, hôm đó qua chụp cùng thằng bạn vài tấm ảnh kỷ niệm nhé.",
       section01HeadingHtml: "Gửi thằng bạn<br /><em>Lê Tuấn Linh</em>",
-      pullQuote: "Lê Văng Linh hay Lê Tuấn Linh gì thì ngày 13/12 này cũng nhớ ghé làm vài kiểu ảnh kỷ niệm thời sinh viên CMC nhé!",
-      letterTitle: "Gửi Lê Tuấn Linh (biệt danh Lê Văng Linh),",
+      pullQuote: "Lê Văn Linh ngày 13/12 này cũng nhớ ghé làm vài kiểu ảnh kỷ niệm thời sinh viên CMC nhé!",
+      letterTitle: "Gửi Lê Tuấn Linh (Lê Văn Linh),",
       letterParagraphs: [
-        "Chủ Nhật 13/12/2026 mình làm Lễ Tốt Nghiệp ở Trung tâm Hội nghị Quốc gia. Cùng học chung trường CMC suốt mấy năm đại học, ngày khép lại quãng đời sinh viên này có ông bạn qua chung vui và chụp vài tấm ảnh kỷ niệm là hết ý rồi!",
-        "Linh có thể ghé ngoài sảnh chính vào một trong hai khung giờ thoải mái nhất là 12:00 trưa (đầu giờ) hoặc 16:30 chiều tối (lúc tan lễ tung mũ), tới cổng cứ ới mình một câu là mình chạy ra đón liền nha."
+        "Chủ Nhật 13/12/2026 tao làm Lễ Tốt Nghiệp ở Trung tâm Hội nghị Quốc gia. Cùng học chung trường CMC suốt mấy năm đại học, ngày khép lại quãng đời sinh viên này có ông bạn qua làm vài tấm ảnh kỷ niệm là hết ý rồi!",
+        ""
       ],
       noteBox2Label: "ĐIỂM HẸN ANH EM",
       noteBox2Text: "Sảnh Phòng Khánh tiết — Trung tâm Hội nghị Quốc gia (57 Đại lộ Thăng Long). Tới cổng nháy máy hoặc nhắn Zalo mình ra đón ngay.",
